@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="xmas">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Merry Christmas, Eugene! - 50s Classics &amp; Gridiron Trivia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lobster&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="xmas" data-lights-state="on">
+  <!-- Shared SVG Glow Gradients for C9 Border Christmas Lights -->
+  <svg id="xmas-lights-defs" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;" aria-hidden="true">
+    <defs>
+      <radialGradient id="xmasGlow-red" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ff6b7d" stop-opacity="0.95" />
+        <stop offset="45%" stop-color="#ff2a44" stop-opacity="0.52" />
+        <stop offset="100%" stop-color="#ff2a44" stop-opacity="0" />
+      </radialGradient>
+      <radialGradient id="xmasGlow-gold" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#fff0a6" stop-opacity="0.95" />
+        <stop offset="45%" stop-color="#fdb927" stop-opacity="0.55" />
+        <stop offset="100%" stop-color="#fdb927" stop-opacity="0" />
+      </radialGradient>
+      <radialGradient id="xmasGlow-green" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#8dffb9" stop-opacity="0.92" />
+        <stop offset="45%" stop-color="#2ecc71" stop-opacity="0.5" />
+        <stop offset="100%" stop-color="#2ecc71" stop-opacity="0" />
+      </radialGradient>
+      <radialGradient id="xmasGlow-blue" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#8ee4ff" stop-opacity="0.95" />
+        <stop offset="45%" stop-color="#0099ff" stop-opacity="0.55" />
+        <stop offset="100%" stop-color="#0099ff" stop-opacity="0" />
+      </radialGradient>
+      <radialGradient id="xmasGlow-purple" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e3b8ff" stop-opacity="0.92" />
+        <stop offset="45%" stop-color="#9d4edd" stop-opacity="0.52" />
+        <stop offset="100%" stop-color="#9d4edd" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <!-- Faint Background Watermark & On-Fire Sunburst (Active during Trivia) -->
+  <div id="game-bg-watermark" class="game-bg-watermark hidden" data-stage="" aria-hidden="true">
+    <div class="watermark-sunburst"></div>
+    <div class="watermark-glow-core"></div>
+    <div class="watermark-emblem">
+      <img id="wm-logo-img" class="watermark-logo-img hidden" src="" alt="" />
+      <div id="wm-band-title" class="watermark-emblem-title">DENVER BRONCOS</div>
+      <div id="wm-band-sub" class="watermark-emblem-sub">MILE HIGH LEGENDS</div>
+    </div>
+  </div>
+
+  <!-- Snowfall & Drift Pile Canvas -->
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Confetti / Sparkle FX Canvas -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Glass Shard Shatter Physics Canvas for C9 Christmas Bulbs -->
+  <canvas id="shatter-canvas" aria-hidden="true"></canvas>
+
+  <!-- Toast Banner for Debug Codes & Lifelines -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- =========================================================
+       TOP GLOBAL CONTROLS BAR (Visible on Hub & Results)
+  ========================================================= -->
+  <header id="top-bar" class="top-bar hidden">
+    <div class="top-bar-left">
+      <button id="btn-home" class="pill-btn" title="Back to Hub">
+        <span class="pill-icon">🏠</span><span class="pill-text">Hub</span>
+      </button>
+      <button id="btn-read-card" class="pill-btn" title="Read Christmas Card">
+        <span class="pill-icon">🎄</span><span class="pill-text">Card</span>
+      </button>
+    </div>
+
+    <div class="top-bar-center">
+      <span class="brand-badge" id="secret-debug-tap" title="Type 'debug' on keyboard for cheats">EUGENE'S HOLIDAY JUKEBOX &amp; GRIDIRON</span>
+    </div>
+
+    <div class="top-bar-right">
+      <button id="btn-toggle-lights" class="pill-btn active" title="Toggle / Repair Christmas Lights">
+        <span class="pill-icon">💡</span><span class="pill-text">Lights</span>
+      </button>
+      <button id="btn-toggle-snow" class="pill-btn active" title="Toggle Snowfall">
+        <span class="pill-icon">❄️</span><span class="pill-text">Snow</span>
+      </button>
+      <button id="btn-toggle-sound" class="pill-btn active" title="Toggle Sound Effects">
+        <span class="pill-icon">🔊</span><span class="pill-text">SFX</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- =========================================================
+         SCREEN 1: 1950s VINTAGE CHRISTMAS CARD COVER
+    ========================================================= -->
+    <section id="cover-screen" class="screen active">
+      <div class="vintage-card cover-card">
+        <div class="card-foil-frame">
+          <!-- Four Corner Logo Medallions -->
+          <div class="medallion medallion-tl" title="40s Junction">
+            <img src="images/logos/40s-junction.png" alt="40s Junction" />
+          </div>
+          <div class="medallion medallion-tr" title="'50s Gold">
+            <img src="images/logos/50s-gold.png" alt="50s Gold" />
+          </div>
+          <div class="medallion medallion-bl" title="'60s Gold">
+            <img src="images/logos/60s-gold.png" alt="60s Gold" />
+          </div>
+          <div class="medallion medallion-br" title="Denver Broncos">
+            <img src="images/logos/broncos-classic.png" alt="Denver Broncos" />
+          </div>
+
+          <div class="cover-crest">
+            <img src="images/logos/nfl-shield.png" alt="NFL Shield" class="cover-nfl-crest" />
+          </div>
+
+          <p class="vintage-kicker">★ SPECIAL EDITION HOLIDAY BROADCAST ★</p>
+          <h1 class="cover-title">Merry Christmas,<br /><span>Eugene!</span></h1>
+          <p class="cover-subtitle">Classic Radio Gold &amp; Legendary Sunday Football</p>
+
+          <div class="cover-sprite-stage">
+            <div class="sprite-actor" data-sprite="chuck-berry" data-anim="walk"></div>
+            <div class="sprite-actor" data-sprite="terrell-davis" data-anim="walk"></div>
+            <div class="sprite-actor" data-sprite="crooner-tux" data-anim="idle"></div>
+          </div>
+
+          <button id="btn-open-card" class="retro-cta-btn">
+            <span>OPEN YOUR CARD</span>
+            <span class="cta-arrow">→</span>
+          </button>
+
+          <p class="cover-stamp">EST. 1942 • HI-FI STEREO • MILE HIGH EDITION</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 2: INSIDE CHRISTMAS LETTER
+    ========================================================= -->
+    <section id="letter-screen" class="screen">
+      <div class="vintage-card letter-card">
+        <div class="card-foil-frame letter-inner">
+          <div class="letter-header">
+            <img src="images/logos/50s-gold.png" alt="50s Gold" class="letter-mini-logo" />
+            <div>
+              <p class="letter-date">DECEMBER 25, 2026</p>
+              <h2 class="letter-heading">Dear Eugene,</h2>
+            </div>
+            <img src="images/logos/broncos-modern.png" alt="Broncos" class="letter-mini-logo" />
+          </div>
+
+          <div class="letter-body">
+            <p>
+              Merry Christmas! Instead of a regular store-bought card that sits on the counter for a week and disappears, I built you your very own holiday trivia game packed with all your favorites.
+            </p>
+            <p>
+              Spin the dial through <strong>'40s Junction</strong>, <strong>'50s Gold</strong>, and <strong>'60s Gold</strong>, then head out to the gridiron for <strong>1960s through 1990s NFL classics</strong> plus a dedicated <strong>Denver Broncos</strong> spotlight. Every single track has 50 hand-picked questions, and each round deals out 20 fresh ones.
+            </p>
+            <p>
+              Score <strong>14 out of 20</strong> on a track to punch your ticket and light up its trophy badge. Clear all 8 tracks to unlock the Grand Champion surprise. Grab a cold Corona, crank up the oldies, and show 'em how it's done!
+            </p>
+            <p class="letter-signoff">
+              Wishing you a warm, happy, and healthy holiday season.<br />
+              <span class="signature">Merry Christmas, James</span>
+            </p>
+          </div>
+
+          <div class="letter-actions">
+            <button id="btn-enter-hub" class="retro-cta-btn">
+              <span>LET'S PLAY TRIVIA!</span>
+              <span class="cta-arrow">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 3: TRIVIA HUB (8 SINGLE-BUTTON CATEGORIES)
+    ========================================================= -->
+    <section id="hub-screen" class="screen">
+      <div class="hub-hero">
+        <div class="hub-hero-text">
+          <p class="hub-kicker">EUGENE'S CLASSIC HOLIDAY ARCADE</p>
+          <h1 class="hub-title">Pick Your Station or Era</h1>
+          <p class="hub-desc">20 questions per round • Score 14/20 to clear • 400 total questions</p>
+        </div>
+
+        <div class="road-progress-box">
+          <div class="road-progress-header">
+            <span id="road-label" class="road-label">🏆 Road to ???</span>
+            <span id="road-count" class="road-count">0 / 8 Cleared</span>
+          </div>
+          <div class="road-bar-track">
+            <div id="road-bar-fill" class="road-bar-fill" style="width: 0%;"></div>
+          </div>
+          <button id="btn-open-champ" class="champ-banner-btn hidden">
+            👑 CLAIM GRAND CHAMPION TROPHY!
+          </button>
+        </div>
+      </div>
+
+      <!-- Section 1: Music Classics -->
+      <div class="hub-section">
+        <div class="section-heading-row">
+          <h2 class="section-heading">🎵 SiriusXM Golden Oldies</h2>
+          <span class="section-sub">Big Band, Doo-Wop &amp; Classic Rock 'n' Roll</span>
+        </div>
+        <div id="music-grid" class="category-grid grid-3"></div>
+      </div>
+
+      <!-- Section 2: Classic NFL & Broncos -->
+      <div class="hub-section">
+        <div class="section-heading-row">
+          <h2 class="section-heading">🏈 Classic NFL &amp; Mile High Legends</h2>
+          <span class="section-sub">Four Decades of Pro Football + Denver Broncos Spotlight</span>
+        </div>
+        <div id="nfl-grid" class="category-grid grid-5"></div>
+      </div>
+
+      <footer class="hub-footer">
+        <span>Tip: Click any glowing C9 bulb to shatter it • Type <code>debug</code> on your keyboard anytime to open the Cheat Console</span>
+      </footer>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 4: GAMEPLAY (V7 REFERENCE TRIVIA LAYOUT)
+    ========================================================= -->
+    <section id="game-screen" class="screen" aria-label="Trivia Gameplay">
+      <div class="game-progress-wrap">
+        <div class="game-progress-header">
+          <button id="btn-quit-game" class="game-hub-link" type="button" title="Back to Hub">&larr; Hub</button>
+          <span id="game-progress-text" class="game-q-counter">Q 1 / 20</span>
+          <span id="game-clinch-text" class="game-clinch-counter">Score: 0 / 14</span>
+        </div>
+        <div class="progress-track">
+          <div id="game-progress-bar" class="progress-fill" style="width: 5%"></div>
+        </div>
+        <div id="game-dots-strip" class="game-dots-strip" aria-label="20-Question Scoreboard"></div>
+      </div>
+
+      <!-- 4 Lifelines Bar Above Question Card -->
+      <div class="lifelines-bar" role="group" aria-label="Lifelines">
+        <button id="ll-5050" class="lifeline-btn" type="button" title="Eliminate two wrong options">
+          <span class="ll-icon">50/50</span>
+          <span class="ll-name">Cut Two</span>
+        </button>
+        <button id="ll-double" class="lifeline-btn" type="button" title="Get two guesses on this question">
+          <span class="ll-icon">2x</span>
+          <span class="ll-name">Double Dip</span>
+        </button>
+        <button id="ll-swap" class="lifeline-btn" type="button" title="Swap for a fresh question">
+          <span class="ll-icon">&#8646;</span>
+          <span class="ll-name">Swap Q</span>
+        </button>
+        <button id="ll-triple" class="lifeline-btn" type="button" title="Reveal Hint + Call your shot for 3 points!">
+          <span class="ll-icon">+3</span>
+          <span class="ll-name">Triple Time</span>
+        </button>
+      </div>
+
+      <!-- Question Card (V7 Style with Veiled Backdrop, 6 Overhead Spotlights & Border C9 Lights) -->
+      <article id="question-card" class="question-card" data-stage="broncos">
+        <div id="q-hailmary-banner" class="hailmary-banner hidden">
+          TRIPLE TIME ACTIVE - WORTH 3 POINTS!
+        </div>
+
+        <div class="q-header-row">
+          <div class="q-tags">
+            <span id="q-team-badge" class="q-tag">Denver Broncos</span>
+            <span id="q-category-badge" class="q-tag q-tag-cat">Mile High Legends</span>
+            <span id="game-streak-pill" class="streak-pill hidden">2x Streak</span>
+            <span id="cheat-badge-game" class="cheat-badge hidden">&infin;</span>
+            <span id="fire-badge-game" class="fire-badge hidden">ON FIRE</span>
+          </div>
+          <button id="btn-hint" class="q-hint-pill" type="button" title="Show a helpful clue">
+            💡 Hint
+          </button>
+        </div>
+
+        <!-- Interactive Stage Box with 6 Overhead Heat-Up Spotlights -->
+        <div id="q-sprite-stage" class="q-sideline-stage" data-heat-level="0" role="button" tabindex="0" aria-label="Trivia stage - click to switch poses">
+          <div id="stage-lights-rig" class="stage-lights-rig" data-heat-level="0" aria-hidden="true">
+            <div class="stage-light-bank bank-left">
+              <div class="stage-lamp lamp-tier-1" data-lamp-tier="1">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+              <div class="stage-lamp lamp-tier-2" data-lamp-tier="2">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+              <div class="stage-lamp lamp-tier-3" data-lamp-tier="3">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+            </div>
+            <div class="stage-light-bank bank-right">
+              <div class="stage-lamp lamp-tier-3" data-lamp-tier="3">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+              <div class="stage-lamp lamp-tier-2" data-lamp-tier="2">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+              <div class="stage-lamp lamp-tier-1" data-lamp-tier="1">
+                <div class="lamp-housing"><span class="lamp-bulb"></span></div>
+                <div class="lamp-beam"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="q-sprite-crew" class="sprite-crew sprite-crew-game" aria-hidden="true">
+            <div id="stage-slot-left" class="sprite-actor-slot">
+              <div id="stage-sprite-left" class="sprite-actor chibi-lg"></div>
+            </div>
+            <div id="stage-slot-right" class="sprite-actor-slot">
+              <div id="stage-sprite-right" class="sprite-actor chibi-lg flip-x"></div>
+            </div>
+          </div>
+          <div id="q-sprite-caption" class="q-sprite-caption">Legend &bull; Legend</div>
+        </div>
+
+        <h2 id="q-text" class="q-text">Loading question...</h2>
+
+        <div id="hint-box" class="hint-box hidden">
+          <strong>💡 Hint:</strong> <span id="hint-text"></span>
+        </div>
+
+        <div id="options-grid" class="options-grid"></div>
+
+        <div id="feedback-banner" class="feedback-banner hidden" role="status" aria-live="polite"></div>
+
+        <div class="q-footer">
+          <button id="btn-next-question" class="btn btn-primary btn-lg hidden" type="button">
+            Next Question &rarr;
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- =========================================================
+         SCREEN 5: ROUND RESULT (EUGENE VICTORY OR BROCK PURDY FAIL)
+    ========================================================= -->
+    <section id="result-screen" class="screen">
+      <div id="result-card" class="vintage-card result-card">
+        <div class="card-foil-frame result-inner">
+          <p id="result-kicker" class="result-kicker">FINAL SCORE</p>
+          <h2 id="result-title" class="result-title">TOUCHDOWN!</h2>
+
+          <div class="result-score-ring">
+            <span id="result-score-big" class="result-score-big">18</span>
+            <span class="result-score-denom">/ 20</span>
+          </div>
+
+          <div id="result-sprites" class="result-sprites"></div>
+
+          <p id="result-message" class="result-message"></p>
+          <p id="result-best-note" class="result-best-note"></p>
+
+          <div class="result-actions">
+            <button id="btn-play-again" class="retro-cta-btn">PLAY AGAIN</button>
+            <button id="btn-result-hub" class="secondary-btn">Back to Hub</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       GRAND CHAMPION MODAL (ALL 8 CLEARED OR 'champ' CODE)
+  ========================================================= -->
+  <div id="champ-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="champ-title">
+    <div class="modal-box champ-modal-box">
+      <button class="modal-close" data-close="champ-modal" aria-label="Close">✕</button>
+      <p class="champ-kicker">★ HALL OF FAME HOLIDAY CHAMPION ★</p>
+      <h2 id="champ-title" class="champ-title">You Swept the Whole Board, Eugene!</h2>
+      <div class="champ-sprites">
+        <div class="sprite-actor" data-sprite="eugene" data-anim="celebrate"></div>
+        <div class="sprite-actor" data-sprite="terrell-davis" data-anim="celebrate"></div>
+        <div class="sprite-actor" data-sprite="joe-namath" data-anim="celebrate"></div>
+        <div class="sprite-actor" data-sprite="diana-ross" data-anim="celebrate"></div>
+      </div>
+      <p class="champ-copy">
+        From Glenn Miller and The Five Satins all the way to Lombardi, Namath, Montana, and Mile High glory, you didn't just play the trivia - you owned every single station and every single era. Pour yourself a cold Corona with a lime and claim your crown!
+      </p>
+      <div class="champ-logos-row">
+        <img src="images/logos/40s-junction.png" alt="40s" />
+        <img src="images/logos/50s-gold.png" alt="50s" />
+        <img src="images/logos/60s-gold.png" alt="60s" />
+        <img src="images/logos/nfl-shield.png" alt="NFL" />
+        <img src="images/logos/broncos-classic.png" alt="Broncos" />
+      </div>
+      <button class="retro-cta-btn" data-close="champ-modal">KEEP PLAYING</button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DEBUG & CHEATS CONSOLE MODAL (Type 'debug' anywhere!)
+  ========================================================= -->
+  <div id="debug-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="debug-title">
+    <div class="modal-box debug-modal-box">
+      <button class="modal-close" data-close="debug-modal" aria-label="Close">✕</button>
+      <div class="debug-header">
+        <div>
+          <p class="debug-kicker">🛠️ DEVELOPER &amp; CHEAT CONSOLE</p>
+          <h2 id="debug-title" class="debug-title">All Secret Codes (19 Active)</h2>
+        </div>
+      </div>
+      <p class="debug-intro">
+        Type any keyword below anywhere on your keyboard, or click <strong>RUN</strong> to trigger it right now.
+      </p>
+
+      <div id="debug-cheats-list" class="debug-cheats-list"></div>
+
+      <div class="debug-note">
+        <strong>Sprite Swap Note:</strong> Custom <code>960x480</code> (8x4) sprite sheets for Eugene and Brock Purdy live at <code>images/sprites/eugene.png</code> and <code>images/sprites/brock-purdy.png</code> - overwrite those two PNGs anytime to swap them in instantly! Music rounds now swap 100% of the time to an era-relevant sprite (12 bundled music sheets active; any extra PNGs dropped into <code>images/sprites/</code> with <code>available: true</code> in <code>MUSIC_SINGER_SPRITES</code> join the pool automatically).
+      </div>
+    </div>
+  </div>
+
+  <script src="data/questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
