@@ -1218,13 +1218,6 @@ body.is-on-fire .sprite-actor {
   z-index: 1;
 }
 
-.question-card[data-stage="40s"] {
-  background: linear-gradient(160deg, rgba(18, 22, 48, 0.94), rgba(10, 13, 28, 0.96));
-}
-.question-card[data-stage="40s"]::before {
-  background-image: url("images/backdrops/bg-stage-40s.svg");
-  opacity: 0.36;
-}
 .question-card[data-stage="50s"] {
   background: linear-gradient(160deg, rgba(34, 21, 13, 0.94), rgba(16, 10, 7, 0.96));
 }
@@ -2178,4 +2171,47 @@ body.in-game .app-shell {
     font-size: 0.92rem;
     min-height: 42px;
   }
+}
+
+/* =========================================================
+   4-COLUMN NFL GRID & MUSIC DIFFICULTY TIER BADGES (V8)
+   ========================================================= */
+.grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 960px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tier-pill {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin: 0 auto 6px;
+}
+.tier-pill-easy {
+  background: rgba(46, 204, 113, 0.22);
+  border: 1px solid #2ecc71;
+  color: #8bf5b7;
+}
+.tier-pill-medium {
+  background: rgba(253, 185, 39, 0.22);
+  border: 1px solid #fdb927;
+  color: #ffe28a;
+}
+.tier-pill-hard {
+  background: rgba(239, 68, 68, 0.24);
+  border: 1px solid #ef4444;
+  color: #ffb3b8;
 }

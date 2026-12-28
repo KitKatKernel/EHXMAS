@@ -1,646 +1,6 @@
-// Eugene's Christmas Card Trivia — 400-Question Bank (8 Categories x 50 Questions)
+// Eugene's Christmas Card Trivia - 515-Question Bank (10 Tracks)
 window.TRIVIA_BANK = {
-  "40s-music": [
-    {
-      "q": "Which big band leader recorded the 1941 smash hit 'Chattanooga Choo Choo'?",
-      "choices": [
-        "Benny Goodman",
-        "Glenn Miller",
-        "Artie Shaw",
-        "Count Basie"
-      ],
-      "answer": 1,
-      "hint": "His orchestra also gave us 'In the Mood' and 'Moonlight Serenade'.",
-      "fact": "'Chattanooga Choo Choo' received the very first gold record award in music history in 1942.",
-      "singer": "glenn-miller",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which singer turned Irving Berlin's 'White Christmas' into the best-selling single of all time in 1942?",
-      "choices": [
-        "Dean Martin",
-        "Bing Crosby",
-        "Frank Sinatra",
-        "Perry Como"
-      ],
-      "answer": 1,
-      "hint": "He starred alongside Fred Astaire in the movie 'Holiday Inn'.",
-      "fact": "Bing Crosby first sang 'White Christmas' on his radio show on Christmas Day 1941.",
-      "singer": "bing-crosby",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "What female vocal trio sang the wartime classic 'Boogie Woogie Bugle Boy' in 1941?",
-      "choices": [
-        "The Lennon Sisters",
-        "The McGuire Sisters",
-        "The Chordettes",
-        "The Andrews Sisters"
-      ],
-      "answer": 3,
-      "hint": "Patty, Maxene, and LaVerne were three sisters from Minneapolis.",
-      "fact": "The Andrews Sisters sold over 75 million records during their career."
-    },
-    {
-      "q": "Which young crooner got his big break singing with Tommy Dorsey's orchestra before going solo in 1942?",
-      "choices": [
-        "Frank Sinatra",
-        "Tony Bennett",
-        "Mel Torme",
-        "Vic Damone"
-      ],
-      "answer": 0,
-      "hint": "He was known as 'Ol' Blue Eyes' and 'The Voice'.",
-      "fact": "Sinatra's 1940 recording of 'I'll Never Smile Again' with Tommy Dorsey topped the very first Billboard chart.",
-      "singer": "frank-sinatra",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which Duke Ellington orchestra standard, composed by Billy Strayhorn, became the band's signature tune in 1941?",
-      "choices": [
-        "Sing, Sing, Sing",
-        "Tuxedo Junction",
-        "String of Pearls",
-        "Take the 'A' Train"
-      ],
-      "answer": 3,
-      "hint": "It was named after a New York City subway line heading to Harlem.",
-      "fact": "Billy Strayhorn wrote the melody using directions Duke Ellington gave him to reach his home in Sugar Hill."
-    },
-    {
-      "q": "Nat King Cole first found major success in the 1940s leading what kind of musical group?",
-      "choices": [
-        "A piano, guitar, and bass trio",
-        "A barbershop quartet",
-        "A 16-piece big band",
-        "A marching brass band"
-      ],
-      "answer": 0,
-      "hint": "He played piano alongside Oscar Moore on guitar and Johnny Miller on bass.",
-      "fact": "The King Cole Trio broke barriers with hits like 'Straighten Up and Fly Right' and 'Route 66'.",
-      "singer": "nat-king-cole",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which classic 1946 Christmas song begins with the lyrics 'Chestnuts roasting on an open fire'?",
-      "choices": [
-        "Winter Wonderland",
-        "Silver Bells",
-        "Have Yourself a Merry Little Christmas",
-        "The Christmas Song"
-      ],
-      "answer": 3,
-      "hint": "Mel Torme co-wrote it on a blistering hot July afternoon.",
-      "fact": "Nat King Cole recorded four different versions of 'The Christmas Song', with the 1961 stereo version being the most famous.",
-      "singer": "nat-king-cole",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which song from the 1944 movie 'Meet Me in St. Louis' was sung by Judy Garland?",
-      "choices": [
-        "Over the Rainbow",
-        "I'll Be Home for Christmas",
-        "Have Yourself a Merry Little Christmas",
-        "White Christmas"
-      ],
-      "answer": 2,
-      "hint": "It was written by Hugh Martin and Ralph Blane for a tearjerker holiday scene.",
-      "fact": "Judy Garland asked the songwriters to soften the original sadder lyrics before filming."
-    },
-    {
-      "q": "Who was known as the 'King of Swing' and famous for his dazzling clarinet playing?",
-      "choices": [
-        "Harry James",
-        "Benny Goodman",
-        "Tommy Dorsey",
-        "Woody Herman"
-      ],
-      "answer": 1,
-      "hint": "His 1938 Carnegie Hall concert brought jazz to America's premier concert hall.",
-      "fact": "Benny Goodman led one of the first racially integrated jazz ensembles in the United States."
-    },
-    {
-      "q": "Which trumpet player led his own big band and scored a huge 1942 hit with 'I've Heard That Song Before'?",
-      "choices": [
-        "Dizzy Gillespie",
-        "Bunny Berigan",
-        "Louis Armstrong",
-        "Harry James"
-      ],
-      "answer": 3,
-      "hint": "He married pin-up movie star Betty Grable in 1943.",
-      "fact": "Harry James was also the bandleader who first discovered and hired a young Frank Sinatra in 1939.",
-      "singer": "frank-sinatra",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which jazz vocalist was nicknamed 'Lady Day' and recorded 'God Bless the Child' in 1941?",
-      "choices": [
-        "Billie Holiday",
-        "Sarah Vaughan",
-        "Ella Fitzgerald",
-        "Dinah Washington"
-      ],
-      "answer": 0,
-      "hint": "She often wore white gardenias in her hair onstage.",
-      "fact": "Lester Young gave Billie Holiday the nickname 'Lady Day'.",
-      "singer": "billie-holiday",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which 1942 Glenn Miller instrumental featured a famous call-and-response brass riff and topped the charts?",
-      "choices": [
-        "A String of Pearls",
-        "Stardust",
-        "Begin the Beguine",
-        "Frenesi"
-      ],
-      "answer": 0,
-      "hint": "Its title sounds like a classic piece of jewelry.",
-      "fact": "Bobby Hackett played the memorable cornet solo on 'A String of Pearls'.",
-      "singer": "glenn-miller",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which vocal group recorded the massive 1940 hit 'Maybe' and later teamed with Ella Fitzgerald on 'Into Each Life Some Rain Must Fall'?",
-      "choices": [
-        "The Pied Pipers",
-        "The Four Freshmen",
-        "The Mills Brothers",
-        "The Ink Spots"
-      ],
-      "answer": 3,
-      "hint": "They were famous for Bill Kenny's soaring tenor and Orville 'Hoppy' Jones's spoken bass bridge.",
-      "fact": "The Ink Spots are widely credited as pioneers of the doo-wop vocal style.",
-      "singer": "ella-fitzgerald",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which four brothers from Piqua, Ohio scored a huge 1943 hit with 'Paper Doll'?",
-      "choices": [
-        "The Dorsey Brothers",
-        "The Ames Brothers",
-        "The Four Lads",
-        "The Mills Brothers"
-      ],
-      "answer": 3,
-      "hint": "They were famous for imitating trumpets and tubas using only their voices.",
-      "fact": "'Paper Doll' stayed at number one for 12 weeks and sold over six million copies."
-    },
-    {
-      "q": "Which singer and actress scored a massive 1945 hit with 'Sentimental Journey' alongside Les Brown's orchestra?",
-      "choices": [
-        "Rosemary Clooney",
-        "Jo Stafford",
-        "Peggy Lee",
-        "Doris Day"
-      ],
-      "answer": 3,
-      "hint": "She went on to become one of Hollywood's biggest box office stars of the 1950s.",
-      "fact": "'Sentimental Journey' became the unofficial homecoming anthem for returning WWII troops."
-    },
-    {
-      "q": "Which jazz trumpeter and vocalist was affectionately known around the world as 'Satchmo'?",
-      "choices": [
-        "Miles Davis",
-        "Louis Armstrong",
-        "Roy Eldridge",
-        "Chet Baker"
-      ],
-      "answer": 1,
-      "hint": "His nickname came from 'Satchelmouth' and his gravelly voice was unmistakable.",
-      "fact": "Louis Armstrong's rhythmic phrasing influenced virtually every jazz and pop singer of the 20th century.",
-      "singer": "louis-armstrong",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Who sang the 1948 hit 'Manana (Is Soon Enough for Me)' and later recorded 'Fever'?",
-      "choices": [
-        "Peggy Lee",
-        "Kay Starr",
-        "Dinah Shore",
-        "Patti Page"
-      ],
-      "answer": 0,
-      "hint": "She also voiced characters and co-wrote songs for Disney's 'Lady and the Tramp'.",
-      "fact": "Peggy Lee got her start as the featured vocalist with Benny Goodman's orchestra."
-    },
-    {
-      "q": "Which 1945 hit by Johnny Mercer and the Pied Pipers urged listeners to 'Accentuate the Positive'?",
-      "choices": [
-        "Swinging on a Star",
-        "Ac-Cent-Tchu-Ate the Positive",
-        "On the Sunny Side of the Street",
-        "Zip-a-Dee-Doo-Dah"
-      ],
-      "answer": 1,
-      "hint": "It was spelled phonetically in the title and co-written with Harold Arlen.",
-      "fact": "The song was inspired by a sermon phrase Johnny Mercer heard on the radio."
-    },
-    {
-      "q": "Which song from the 1942 film 'Casablanca' was famously played by Dooley Wilson at the piano?",
-      "choices": [
-        "Night and Day",
-        "Blue Moon",
-        "As Time Goes By",
-        "Stardust"
-      ],
-      "answer": 2,
-      "hint": "Ilsa asks Sam to play it 'for old times' sake'.",
-      "fact": "Because of a musicians' union recording strike in 1942, Rudy Vallee's 1931 recording was reissued and hit number one."
-    },
-    {
-      "q": "Which velvety-voiced baritone scored a huge 1945 hit with 'Till the End of Time' and hosted a beloved TV show?",
-      "choices": [
-        "Robert Goulet",
-        "Andy Williams",
-        "Eddie Fisher",
-        "Perry Como"
-      ],
-      "answer": 3,
-      "hint": "Before fame, he worked as a barber in Canonsburg, Pennsylvania.",
-      "fact": "Perry Como's relaxed cardigan-sweater style made him one of the calmest stars in television history."
-    },
-    {
-      "q": "Which song by Nat King Cole urged drivers to 'get your kicks' along a famous American highway in 1946?",
-      "choices": [
-        "Tuxedo Junction",
-        "Chattanooga Choo Choo",
-        "Route 66",
-        "Pennsylvania 6-5000"
-      ],
-      "answer": 2,
-      "hint": "Bobby Troup wrote the lyrics while driving from Pennsylvania to Los Angeles.",
-      "fact": "The highway ran from Chicago all the way to Santa Monica, California.",
-      "singer": "nat-king-cole",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which trombonist was known as the 'Sentimental Gentleman of Swing'?",
-      "choices": [
-        "Tommy Dorsey",
-        "Jimmy Dorsey",
-        "Jack Teagarden",
-        "Glenn Miller"
-      ],
-      "answer": 0,
-      "hint": "He had a famous lifelong rivalry with his saxophone-playing older brother Jimmy.",
-      "fact": "Tommy Dorsey's smooth upper-register trombone tone was showcased on 'I'm Getting Sentimental Over You'."
-    },
-    {
-      "q": "Which 1944 Bing Crosby hit from the movie 'Going My Way' won the Academy Award for Best Original Song?",
-      "choices": [
-        "Moonlight Becomes You",
-        "Swinging on a Star",
-        "Pennies from Heaven",
-        "Don't Fence Me In"
-      ],
-      "answer": 1,
-      "hint": "Its chorus asks if you'd rather carry moonbeams home in a jar or be a mule.",
-      "fact": "'Going My Way' also won Best Picture and Best Actor for Bing Crosby.",
-      "singer": "bing-crosby",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Who was the 'First Lady of Song', famed for her unmatched scat singing and crystal-clear tone?",
-      "choices": [
-        "Lena Horne",
-        "Ella Fitzgerald",
-        "Billie Holiday",
-        "Carmen McRae"
-      ],
-      "answer": 1,
-      "hint": "She first gained fame as a teenager winning Amateur Night at the Apollo Theater.",
-      "fact": "Ella Fitzgerald won 13 Grammy Awards and sang with Chick Webb's orchestra in her early career.",
-      "singer": "ella-fitzgerald",
-      "singerTiming": "reveal"
-    },
-    {
-      "q": "Which 1943 wartime classic by Bing Crosby promised 'You can plan on me, please have snow and mistletoe'?",
-      "choices": [
-        "White Christmas",
-        "Sleigh Ride",
-        "Silver Bells",
-        "I'll Be Home for Christmas"
-      ],
-      "answer": 3,
-      "hint": "It ends with the poignant line 'if only in my dreams'.",
-      "fact": "The song became the most requested tune at USO shows across Europe and the Pacific.",
-      "singer": "bing-crosby",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which lively 1946 jump-blues train smash by Louis Jordan and His Tympany Five topped the R&B charts for 18 weeks?",
-      "choices": [
-        "Choo Choo Ch'Boogie",
-        "Caldonia",
-        "Mack the Knife",
-        "Minnie the Moocher"
-      ],
-      "answer": 0,
-      "hint": "This jump-blues train song topped the R&B charts for 18 straight weeks.",
-      "fact": "Louis Jordan's jump blues records were a direct bridge between 1940s swing and 1950s rock and roll."
-    },
-    {
-      "q": "Which famous New York City hotel phone number became a swinging 1940 Glenn Miller hit?",
-      "choices": [
-        "Klondike 5-1234",
-        "Lexington 4-9000",
-        "Butterfield 8",
-        "Pennsylvania 6-5000"
-      ],
-      "answer": 3,
-      "hint": "The band members shouted the phone number right in the middle of the tune.",
-      "fact": "The Hotel Pennsylvania across from Penn Station kept that famous phone number for decades.",
-      "singer": "glenn-miller",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which Nashville bandleader and pianist scored a massive 17-week #1 hit in 1947 with 'Near You'?",
-      "choices": [
-        "Hoagy Carmichael",
-        "Eddy Duchin",
-        "Francis Craig",
-        "Liberace"
-      ],
-      "answer": 2,
-      "hint": "He was a Nashville bandleader whose bouncy piano intro became the song's trademark.",
-      "fact": "'Near You' held the number one spot for 17 consecutive weeks in 1947."
-    },
-    {
-      "q": "Which big band leader was famous for his 'one-finger' piano style and the Kansas City swing anthem 'One O'Clock Jump'?",
-      "choices": [
-        "Duke Ellington",
-        "Count Basie",
-        "Earl Hines",
-        "Fletcher Henderson"
-      ],
-      "answer": 1,
-      "hint": "His royal nickname was bestowed by a radio announcer in Kansas City.",
-      "fact": "Count Basie's rhythm section was nicknamed the 'All-American Rhythm Section'."
-    },
-    {
-      "q": "Which romantic 1940 ballad became Artie Shaw's signature clarinet showcase?",
-      "choices": [
-        "Frenesi",
-        "Sing, Sing, Sing",
-        "Woodchopper's Ball",
-        "In the Mood"
-      ],
-      "answer": 0,
-      "hint": "Its title is a Spanish word meaning frenzy or passion, and it hit #1 for 13 weeks.",
-      "fact": "Artie Shaw also popularized Cole Porter's 'Begin the Beguine' just two years earlier."
-    },
-    {
-      "q": "Which comedian and bandleader had a novelty smash in 1942 mocking Hitler called 'Der Fuehrer's Face'?",
-      "choices": [
-        "Kay Kyser",
-        "Red Skelton",
-        "Phil Harris",
-        "Spike Jones"
-      ],
-      "answer": 3,
-      "hint": "His band was called the City Slickers and used cowbells, washboards, and pistol shots.",
-      "fact": "Spike Jones turned chaotic sound effects into precision musical comedy."
-    },
-    {
-      "q": "Which 1944 hit by Bing Crosby and the Andrews Sisters was originally written by Cole Porter for an unproduced Western?",
-      "choices": [
-        "Don't Fence Me In",
-        "Tumbling Tumbleweeds",
-        "Pistol Packin' Mama",
-        "Deep in the Heart of Texas"
-      ],
-      "answer": 0,
-      "hint": "It begins 'Oh, give me land, lots of land under starry skies above'.",
-      "fact": "The duo's recording stayed at number one for eight straight weeks.",
-      "singer": "bing-crosby",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which iconic blues and jazz singer sang 'Stormy Weather' in the 1943 movie of the same name?",
-      "choices": [
-        "Pearl Bailey",
-        "Lena Horne",
-        "Ethel Waters",
-        "Bessie Smith"
-      ],
-      "answer": 1,
-      "hint": "She was one of Hollywood's first major African American studio contract stars.",
-      "fact": "'Stormy Weather' remained Lena Horne's signature song for the rest of her life."
-    },
-    {
-      "q": "Which 1940s radio program broadcast the biggest hits of the week live with a studio orchestra?",
-      "choices": [
-        "The Ed Sullivan Show",
-        "American Bandstand",
-        "Soul Train",
-        "Your Hit Parade"
-      ],
-      "answer": 3,
-      "hint": "Frank Sinatra and Doris Day both served as featured vocalists on this countdown show.",
-      "fact": "'Your Hit Parade' began on radio in 1935 and moved to television in 1950."
-    },
-    {
-      "q": "Which 1941 Jimmy Dorsey Orchestra hit featured vocals by Helen O'Connell and Bob Eberly?",
-      "choices": [
-        "Amapola",
-        "Harbor Lights",
-        "Stardust",
-        "Blueberry Hill"
-      ],
-      "answer": 0,
-      "hint": "They also teamed up on 'Green Eyes' and 'Tangerine'.",
-      "fact": "Jimmy Dorsey dominated 1941 with five different number-one singles."
-    },
-    {
-      "q": "Which cowboy singer recorded the 1949 Christmas classic 'Rudolph the Red-Nosed Reindeer'?",
-      "choices": [
-        "Tex Ritter",
-        "Gene Autry",
-        "Roy Rogers",
-        "Hank Williams"
-      ],
-      "answer": 1,
-      "hint": "He was known as 'The Singing Cowboy'.",
-      "fact": "Gene Autry initially didn't want to record 'Rudolph', until his wife Ina convinced him kids would love it."
-    },
-    {
-      "q": "Which 1948 novelty Christmas hit by Spike Jones featured a missing front tooth?",
-      "choices": [
-        "Grandma Got Run Over by a Reindeer",
-        "I Saw Mommy Kissing Santa Claus",
-        "All I Want for Christmas Is My Two Front Teeth",
-        "Nuttin' for Christmas"
-      ],
-      "answer": 2,
-      "hint": "A second-grade music teacher wrote it after noticing almost his whole class was missing front teeth.",
-      "fact": "George Rock sang the hilarious lisping vocal on Spike Jones's chart-topping version."
-    },
-    {
-      "q": "Which smoky-voiced 1940s singer scored a #1 hit with 'Buttons and Bows' in 1948?",
-      "choices": [
-        "Jo Stafford",
-        "Dinah Shore",
-        "Patti Page",
-        "Margaret Whiting"
-      ],
-      "answer": 1,
-      "hint": "She later told television viewers to 'See the USA in your Chevrolet'.",
-      "fact": "'Buttons and Bows' won the Oscar for Best Original Song from the Bob Hope movie 'The Paleface'."
-    },
-    {
-      "q": "Which 1948 hit by Vaughn Monroe became a beloved holiday staple even though Christmas is never mentioned in it?",
-      "choices": [
-        "Baby, It's Cold Outside",
-        "Let It Snow! Let It Snow! Let It Snow!",
-        "Jingle Bells",
-        "Winter Wonderland"
-      ],
-      "answer": 1,
-      "hint": "Its opening line says 'Oh, the weather outside is frightful'.",
-      "fact": "Like 'The Christmas Song', it was written during a sweltering heatwave in Hollywood in July 1945."
-    },
-    {
-      "q": "Which country legend released 'Lovesick Blues' in 1949, earning six encores at his Grand Ole Opry debut?",
-      "choices": [
-        "Lefty Frizzell",
-        "Hank Williams",
-        "Eddy Arnold",
-        "Ernest Tubb"
-      ],
-      "answer": 1,
-      "hint": "He also wrote 'Your Cheatin' Heart' and 'Hey, Good Lookin''.",
-      "fact": "Hank Williams's distinct yodel on 'Lovesick Blues' made him an overnight country superstar."
-    },
-    {
-      "q": "What happened to bandleader Glenn Miller in December 1944?",
-      "choices": [
-        "His plane disappeared over the English Channel",
-        "He moved to Hollywood to direct films",
-        "He merged his band with Benny Goodman's",
-        "He retired to California"
-      ],
-      "answer": 0,
-      "hint": "He was serving as a Major in the U.S. Army Air Forces, flying from England to Paris.",
-      "fact": "Glenn Miller was heading to Paris to arrange Christmas concerts for Allied troops when his single-engine Norseman vanished.",
-      "singer": "glenn-miller",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which 1949 duet from the film 'Neptune's Daughter' won an Oscar and became a winter radio standard?",
-      "choices": [
-        "Baby, It's Cold Outside",
-        "Something Stupid",
-        "A Bushel and a Peck",
-        "True Love"
-      ],
-      "answer": 0,
-      "hint": "Frank Loesser wrote it to sing with his wife at house parties.",
-      "fact": "Both Johnny Mercer & Margaret Whiting and Dinah Shore & Buddy Clark had big 1949 chart hits with it."
-    },
-    {
-      "q": "Which trumpet virtuoso helped pioneer bebop in the 1940s with his bent-bell trumpet and puffed cheeks?",
-      "choices": [
-        "Al Hirt",
-        "Harry James",
-        "Bunny Berigan",
-        "Dizzy Gillespie"
-      ],
-      "answer": 3,
-      "hint": "He co-led the bebop revolution alongside saxophonist Charlie Parker.",
-      "fact": "Dizzy's iconic upturned trumpet bell happened by accident in 1953 when someone fell onto his horn on a stand."
-    },
-    {
-      "q": "Which 1942 hit by Vaughn Monroe also served as his famous radio theme song?",
-      "choices": [
-        "Ghost Riders in the Sky",
-        "Ballerina",
-        "There! I've Said It Again",
-        "Racing with the Moon"
-      ],
-      "answer": 3,
-      "hint": "He had a booming baritone voice and also hit #1 with '(Ghost) Riders in the Sky' in 1949.",
-      "fact": "Vaughn Monroe's 'Riders in the Sky' was one of the biggest Western hits of the entire decade."
-    },
-    {
-      "q": "Which 1940 song by Glenn Miller was famously titled after an Alabama nightspot near Birmingham?",
-      "choices": [
-        "Little Brown Jug",
-        "Tuxedo Junction",
-        "Kalamazoo",
-        "Moonlight Cocktail"
-      ],
-      "answer": 1,
-      "hint": "Erskine Hawkins recorded the original in 1939 before Miller took it to #1.",
-      "fact": "The real Tuxedo Junction was a bustling streetcar transfer stop and jazz dance hall in Ensley, Alabama.",
-      "singer": "glenn-miller",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which clarinetist and bandleader was known as the 'King of the Clarinet' alongside Benny Goodman and married Lana Turner?",
-      "choices": [
-        "Pete Fountain",
-        "Woody Herman",
-        "Jimmy Dorsey",
-        "Artie Shaw"
-      ],
-      "answer": 3,
-      "hint": "He recorded 'Star Dust' and 'Frenesi' and was married eight times.",
-      "fact": "Artie Shaw's 1940 recording of 'Star Dust' is inducted into the Grammy Hall of Fame."
-    },
-    {
-      "q": "Which 1946 Al Jolson hit saw a huge revival after the hit biopic 'The Jolson Story'?",
-      "choices": [
-        "April Showers",
-        "Swanee",
-        "The Anniversary Song",
-        "Toot, Toot, Tootsie"
-      ],
-      "answer": 2,
-      "hint": "Its waltz melody begins 'Oh, how we danced on the night we were wed'.",
-      "fact": "The movie revived Jolson's career and made him a top-selling recording artist all over again."
-    },
-    {
-      "q": "Which 1942 Glenn Miller song spelled out the name of a real Michigan city?",
-      "choices": [
-        "(I've Got a Gal in) Kalamazoo",
-        "Mackinac Island",
-        "Detroit City",
-        "Ann Arbor Blues"
-      ],
-      "answer": 0,
-      "hint": "Tex Beneke and the Modernaires sang the playful 'A-B-C-D-E-F-G-H-I got a gal...' lyric.",
-      "fact": "The song was featured in the movie 'Orchestra Wives' and topped the charts for eight weeks.",
-      "singer": "glenn-miller",
-      "singerTiming": "immediate"
-    },
-    {
-      "q": "Which bandleader led 'The Band of Renown' and kept Doris Day as his star singer in the mid-1940s?",
-      "choices": [
-        "Kay Kyser",
-        "Sammy Kaye",
-        "Guy Lombardo",
-        "Les Brown"
-      ],
-      "answer": 3,
-      "hint": "His orchestra later became Bob Hope's longtime touring and TV band.",
-      "fact": "Les Brown's Band of Renown toured the world with Bob Hope for nearly 50 years."
-    },
-    {
-      "q": "Which bandleader was famous every New Year's Eve for playing 'Auld Lang Syne' from New York City?",
-      "choices": [
-        "Guy Lombardo",
-        "Lawrence Welk",
-        "Paul Whiteman",
-        "Fred Waring"
-      ],
-      "answer": 0,
-      "hint": "His group was billed as 'The Sweetest Music This Side of Heaven'.",
-      "fact": "Guy Lombardo and his Royal Canadians broadcast from the Roosevelt Grill and Waldorf-Astoria for decades."
-    }
-  ],
-  "50s-music": [
+  "50s-easy": [
     {
       "q": "Which Elvis Presley single topped the charts in 1956 with 'Don't Be Cruel' on one side and what song on the flip side?",
       "choices": [
@@ -1276,7 +636,1299 @@ window.TRIVIA_BANK = {
       "fact": "Merle Travis originally wrote 'Sixteen Tons' based on his own father's life in Kentucky coal mines."
     }
   ],
-  "60s-music": [
+  "50s-medium": [
+    {
+      "q": "Which famous Memphis record label discovered Elvis Presley, Johnny Cash, Jerry Lee Lewis, and Carl Perkins?",
+      "choices": [
+        "Specialty Records",
+        "Sun Records",
+        "Atlantic Records",
+        "Chess Records"
+      ],
+      "answer": 1,
+      "hint": "Sam Phillips founded it at 706 Union Avenue in Memphis.",
+      "fact": "Sun Records sold Elvis Presley's contract to RCA Victor in 1955 for $35,000.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "When Elvis Presley appeared on 'The Ed Sullivan Show' in January 1957, cameramen famously filmed him only from where?",
+      "choices": [
+        "The waist up",
+        "Behind the guitar",
+        "The knees up",
+        "In silhouette"
+      ],
+      "answer": 0,
+      "hint": "TV censors were nervous about his swiveling hips.",
+      "fact": "Despite the controversy, Ed Sullivan told viewers onstage that Elvis was 'a real decent, fine boy'.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which Chicago blues and rock label signed Chuck Berry and Bo Diddley in 1955?",
+      "choices": [
+        "Imperial Records",
+        "King Records",
+        "Vee-Jay Records",
+        "Chess Records"
+      ],
+      "answer": 3,
+      "hint": "Brothers Leonard and Phil Chess ran the studio at 2120 South Michigan Avenue.",
+      "fact": "Muddy Waters personally recommended Chuck Berry to Leonard Chess.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1955 Chuck Berry debut single told the wild story of a car chase with a V-8 Ford?",
+      "choices": [
+        "Roll Over Beethoven",
+        "Maybellene",
+        "School Days",
+        "Sweet Little Sixteen"
+      ],
+      "answer": 1,
+      "hint": "It was adapted from the country fiddle tune 'Ida Red'.",
+      "fact": "'Maybellene' raced to #1 on the R&B chart and #5 on the pop chart.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "What was the name of Buddy Holly's legendary backing band?",
+      "choices": [
+        "The Crickets",
+        "The Blue Caps",
+        "The Comets",
+        "The Jordanaires"
+      ],
+      "answer": 0,
+      "hint": "They named themselves after a chirping insect, which later inspired The Beatles' insect pun!",
+      "fact": "Buddy Holly and The Crickets recorded their early hits in Clovis, New Mexico.",
+      "singer": "buddy-holly",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 Elvis Presley movie clip featured him dancing on a multi-level cellblock set?",
+      "choices": [
+        "Loving You",
+        "G.I. Blues",
+        "King Creole",
+        "Jailhouse Rock"
+      ],
+      "answer": 3,
+      "hint": "Leiber and Stoller wrote the title track, and Elvis helped choreograph the dance himself.",
+      "fact": "The 'Jailhouse Rock' sequence is widely considered one of the earliest true rock music videos.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 Little Richard smash warned 'Long Tall Sally' about Uncle John hiding in the alley?",
+      "choices": [
+        "Lucille",
+        "Keep A-Knockin'",
+        "Good Golly, Miss Molly",
+        "Long Tall Sally"
+      ],
+      "answer": 3,
+      "hint": "Pat Boone recorded a tame pop cover, but Little Richard sang it fast so Boone couldn't copy the phrasing.",
+      "fact": "Paul McCartney loved singing 'Long Tall Sally' so much it became a staple of early Beatles concerts.",
+      "singer": "little-richard",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which legendary songwriting team wrote 'Hound Dog', 'Jailhouse Rock', 'Yakety Yak', and 'Stand by Me'?",
+      "choices": [
+        "Doc Pomus and Mort Shuman",
+        "Boudleaux and Felice Bryant",
+        "Gerry Goffin and Carole King",
+        "Jerry Leiber and Mike Stoller"
+      ],
+      "answer": 3,
+      "hint": "They called themselves 'two Jewish kids from the East Coast writing blues for California'.",
+      "fact": "Leiber and Stoller pioneered the role of the independent pop record producer."
+    },
+    {
+      "q": "Which rockabilly star sang the 1956 classic 'Be-Bop-A-Lula' with his band The Blue Caps?",
+      "choices": [
+        "Johnny Burnette",
+        "Gene Vincent",
+        "Carl Perkins",
+        "Eddie Cochran"
+      ],
+      "answer": 1,
+      "hint": "He wore a black leather jacket and had a haunting echo on his voice.",
+      "fact": "Gene Vincent recorded 'Be-Bop-A-Lula' in Nashville in May 1956 for Capitol Records."
+    },
+    {
+      "q": "Which 1957 Fats Domino hit was actually co-written by him and opened with 'I'm walkin', yes indeed'?",
+      "choices": [
+        "Walking to New Orleans",
+        "I'm in Love Again",
+        "I'm Walkin'",
+        "Ain't That a Shame"
+      ],
+      "answer": 2,
+      "hint": "Ricky Nelson also covered it on 'The Adventures of Ozzie and Harriet' the same year.",
+      "fact": "Fats Domino scored more Top 40 hits in the 1950s than Chuck Berry, Little Richard, and Buddy Holly combined.",
+      "singer": "fats-domino",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which wild 1956 theatrical R&B track by Screamin' Jay Hawkins became a Halloween rock classic?",
+      "choices": [
+        "Monster Mash",
+        "Witch Doctor",
+        "I Put a Spell on You",
+        "Fever"
+      ],
+      "answer": 2,
+      "hint": "He often emerged onstage from a flaming coffin carrying a skull named Henry.",
+      "fact": "The song was originally planned as a slow ballad until a rowdy studio session turned it into a howling classic."
+    },
+    {
+      "q": "Which 1957 hit by The Everly Brothers was written by husband-and-wife Nashville team Boudleaux and Felice Bryant?",
+      "choices": [
+        "Donna",
+        "Earth Angel",
+        "Blueberry Hill",
+        "Bye Bye Love"
+      ],
+      "answer": 3,
+      "hint": "Over 30 other artists rejected the song before Don and Phil recorded it.",
+      "fact": "'Bye Bye Love' shot to #2 pop and #1 country, launching the Everly Brothers' string of smashes."
+    },
+    {
+      "q": "Which 1958 novelty smash by Sheb Wooley described a one-eyed, one-horned flying creature?",
+      "choices": [
+        "Alley Oop",
+        "The Purple People Eater",
+        "Beep Beep",
+        "Witch Doctor"
+      ],
+      "answer": 1,
+      "hint": "It spent six straight weeks at #1 in the summer of 1958.",
+      "fact": "Sheb Wooley was also a character actor who later starred on the Western TV series 'Rawhide'."
+    },
+    {
+      "q": "Which 1956 hit by Little Willie John was later covered by Peggy Lee with just finger snaps and upright bass?",
+      "choices": [
+        "Hearts of Stone",
+        "Goodnight, Sweetheart, Goodnight",
+        "Why Do Fools Fall in Love",
+        "Fever"
+      ],
+      "answer": 3,
+      "hint": "You give me this when you kiss me!",
+      "fact": "Little Willie John's original version hit #1 on the R&B chart two years before Peggy Lee's pop smash."
+    },
+    {
+      "q": "Which 1957 hit by Chuck Berry urged classical composers to make room for rhythm and blues?",
+      "choices": [
+        "Carol",
+        "Roll Over Beethoven",
+        "Sweet Little Sixteen",
+        "Rock and Roll Music"
+      ],
+      "answer": 1,
+      "hint": "Tell Tchaikovsky the news!",
+      "fact": "Chuck Berry wrote it after getting annoyed that his sister Lucy always hogged the family piano practicing classical pieces.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1958 guitar instrumental by Duane Eddy introduced his trademark low-string 'twang' sound?",
+      "choices": [
+        "Rumble",
+        "Sleep Walk",
+        "Rebel-'Rouser",
+        "Walk, Don't Run"
+      ],
+      "answer": 2,
+      "hint": "He played melodies on the bass strings of his Gretsch guitar with heavy echo.",
+      "fact": "Producer Lee Hazlewood recorded the echo inside a giant empty grain storage tank in Phoenix."
+    },
+    {
+      "q": "Which 1955 R&B smash by Big Joe Turner was later cleaned up and covered by Bill Haley?",
+      "choices": [
+        "Shake, Rattle and Roll",
+        "See You Later, Alligator",
+        "Rock Around the Clock",
+        "Lawdy Miss Clawdy"
+      ],
+      "answer": 0,
+      "hint": "Get out of that bed, wash your face and hands!",
+      "fact": "Big Joe Turner was a towering Kansas City blues shouter nicknamed 'The Boss of the Blues'."
+    },
+    {
+      "q": "Which 1958 smash by Bobby Day featured chirping birds and a classic 'tweet, tweedle-lee-deet' flute riff?",
+      "choices": [
+        "Rockin' Robin",
+        "Tequila",
+        "Little Bitty Pretty One",
+        "Lollipop"
+      ],
+      "answer": 0,
+      "hint": "A young Michael Jackson took his own cover of it to #2 in 1972.",
+      "fact": "Bobby Day also wrote the 1957 classic 'Little Bitty Pretty One' for Thurston Harris."
+    },
+    {
+      "q": "Which 1959 haunting slow-dance hit by Phil Phillips was recorded in Lake Charles, Louisiana?",
+      "choices": [
+        "Smoke Gets in Your Eyes",
+        "Twilight Time",
+        "Sea of Love",
+        "Earth Angel"
+      ],
+      "answer": 2,
+      "hint": "Come with me, my love, to the...",
+      "fact": "Phil Phillips was working as a bellhop when he wrote the song for his girlfriend."
+    },
+    {
+      "q": "Which vocal group fronted by Clyde McPhatter (and later Ben E. King) scored a 1959 smash with 'There Goes My Baby'?",
+      "choices": [
+        "The Coasters",
+        "The Moonglows",
+        "The Platters",
+        "The Drifters"
+      ],
+      "answer": 3,
+      "hint": "It was one of the very first R&B hits to feature lush orchestral strings.",
+      "fact": "Atlantic Records co-founder Ahmet Ertegun initially thought the strings sounded out of tune until it became a huge #2 hit."
+    },
+    {
+      "q": "Which 1950 #1 Nat King Cole ballad was named after Leonardo da Vinci's famous portrait?",
+      "choices": [
+        "Nature Boy",
+        "Mona Lisa",
+        "Unforgettable",
+        "Too Young"
+      ],
+      "answer": 1,
+      "hint": "It won the Academy Award for Best Original Song from the film 'Captain Carey, U.S.A.'.",
+      "fact": "'Mona Lisa' spent eight weeks at #1 and sold over three million copies.",
+      "singer": "nat-king-cole",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1951 Nat King Cole classic was later turned into a Grammy-winning virtual duet with his daughter Natalie in 1991?",
+      "choices": [
+        "L-O-V-E",
+        "Ramblin' Rose",
+        "Unforgettable",
+        "Smile"
+      ],
+      "answer": 2,
+      "hint": "That's what you are, in every way...",
+      "fact": "Gordon Jenkins arranged the sweeping string backing for Nat King Cole's original recording.",
+      "singer": "nat-king-cole",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 Elvis Presley single stayed at #1 on the Billboard charts for eight weeks and opened with 'Well, since my baby left me'?",
+      "choices": [
+        "All Shook Up",
+        "Heartbreak Hotel",
+        "Too Much",
+        "Teddy Bear"
+      ],
+      "answer": 1,
+      "hint": "It was Elvis's very first single after moving to RCA Victor.",
+      "fact": "Songwriter Mae Boren Axton got the idea from a newspaper article about a lonely hotel guest.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which iconic 1956 doo-wop song by The Platters claimed 'Oh yes, I'm the great...'?",
+      "choices": [
+        "Smoke Gets in Your Eyes",
+        "My Prayer",
+        "The Great Pretender",
+        "Twilight Time"
+      ],
+      "answer": 2,
+      "hint": "Manager Buck Ram wrote it in just 20 minutes in a Las Vegas hotel washroom.",
+      "fact": "It became The Platters' first #1 hit on the Billboard pop chart."
+    },
+    {
+      "q": "Which 1958 novelty hit by David Seville featured sped-up tape vocals singing 'Ooh eeh ooh ah ah ting tang walla walla bing bang'?",
+      "choices": [
+        "Beep Beep",
+        "The Chipmunk Song",
+        "Witch Doctor",
+        "Alley Oop"
+      ],
+      "answer": 2,
+      "hint": "Ross Bagdasarian later used the exact same tape-speed trick to create Alvin and the Chipmunks!",
+      "fact": "Later that same year, 'The Chipmunk Song (Christmas Don't Be Late)' also shot straight to #1."
+    },
+    {
+      "q": "Which 1955 Bo Diddley B-side became an instant rock standard alongside 'Bo Diddley'?",
+      "choices": [
+        "I'm a Man",
+        "Who Do You Love?",
+        "Road Runner",
+        "Mona"
+      ],
+      "answer": 0,
+      "hint": "He spells out M-A-N over a stomping blues riff.",
+      "fact": "Muddy Waters recorded his own famous answer song 'Mannish Boy' just weeks later.",
+      "singer": "bo-diddley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1954 song by The Moonglows became one of the cornerstones of romantic doo-wop?",
+      "choices": [
+        "Pledging My Love",
+        "Sincerely",
+        "A Thousand Miles Away",
+        "Goodnight, Sweetheart, Goodnight"
+      ],
+      "answer": 1,
+      "hint": "DJ Alan Freed helped launch their career in Cleveland and co-wrote the credit.",
+      "fact": "Harvey Fuqua sang lead on 'Sincerely' and later mentored young singers at Motown, including Marvin Gaye.",
+      "singer": "marvin-gaye",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1957 hit by Sam Cooke was originally rejected by Specialty Records for sounding too pop, leading him to sign with Keen Records?",
+      "choices": [
+        "Only Sixteen",
+        "Chain Gang",
+        "Wonderful World",
+        "You Send Me"
+      ],
+      "answer": 3,
+      "hint": "Darling, you send me, honest you do...",
+      "fact": "'You Send Me' knocked Elvis Presley's 'Jailhouse Rock' off the #1 spot.",
+      "singer": "sam-cooke",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1959 Coasters smash poked fun at a mischievous classroom clown who always asked 'Why's everybody always pickin' on me?'?",
+      "choices": [
+        "Along Came Jones",
+        "Charlie Brown",
+        "Young Blood",
+        "Poison Ivy"
+      ],
+      "answer": 1,
+      "hint": "He's a clown, that clown - why's everybody always pickin' on me?",
+      "fact": "Bass singer Dub Jones delivered the hilarious spoken punchline at the end of the track."
+    },
+    {
+      "q": "Which 1956 movie starring Jayne Mansfield featured cameo performances by Little Richard, Fats Domino, Gene Vincent, and The Platters?",
+      "choices": [
+        "The Girl Can't Help It",
+        "High School Confidential",
+        "Don't Knock the Rock",
+        "Blackboard Jungle"
+      ],
+      "answer": 0,
+      "hint": "Little Richard belted out the title theme song in glorious CinemaScope color.",
+      "fact": "The film is one of the very few surviving color movies capturing 1950s rock pioneers in their prime.",
+      "singer": "fats-domino",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1957 hit by Huey 'Piano' Smith and the Clowns became a New Orleans Mardi Gras rock classic?",
+      "choices": [
+        "Rockin' Pneumonia and the Boogie Woogie Flu",
+        "Blueberry Hill",
+        "Lawdy Miss Clawdy",
+        "Sea Cruise"
+      ],
+      "answer": 0,
+      "hint": "I wanna jump, but I'm afraid I'll fall!",
+      "fact": "Johnny Rivers later took a cover of 'Rockin' Pneumonia' into the Top 10 in 1972."
+    },
+    {
+      "q": "Which 1959 Frankie Ford smash featured a ringing ship's bell and was actually recorded over Huey 'Piano' Smith's backing track?",
+      "choices": [
+        "Stagger Lee",
+        "Sea Cruise",
+        "Kansas City",
+        "Personality"
+      ],
+      "answer": 1,
+      "hint": "Ooh-wee, ooh-wee baby, won't you let me take you on a...",
+      "fact": "Ace Records producer Johnny Vincent dubbed teenager Frankie Ford's vocal onto Smith's track while Smith was away on tour."
+    },
+    {
+      "q": "Which 1956 hit by Doris Day won the Academy Award for Best Original Song from Hitchcock's 'The Man Who Knew Too Much'?",
+      "choices": [
+        "Que Sera, Sera (Whatever Will Be, Will Be)",
+        "Pillow Talk",
+        "Secret Love",
+        "Sentimental Journey"
+      ],
+      "answer": 0,
+      "hint": "When I was just a little girl, I asked my mother what will I be...",
+      "fact": "Doris Day initially thought it was just a children's song until it became her biggest signature hit."
+    },
+    {
+      "q": "Which powerhouse singer was nicknamed 'Miss Rhythm' and scored huge 1950s Atlantic R&B hits like 'Mama, He Treats Your Daughter Mean'?",
+      "choices": [
+        "Etta James",
+        "LaVern Baker",
+        "Big Mama Thornton",
+        "Ruth Brown"
+      ],
+      "answer": 3,
+      "hint": "Her huge sales in the early 1950s earned Atlantic Records the nickname 'The House That Ruth Built'.",
+      "fact": "Ruth Brown later won both a Tony Award and a Grammy Award in the late 1980s."
+    },
+    {
+      "q": "Which 1959 #1 hit by Wilbert Harrison declared he was heading to a famous Missouri town to get some 'crazy little women'?",
+      "choices": [
+        "El Paso",
+        "Kansas City",
+        "Route 66",
+        "Tallahassee Lassie"
+      ],
+      "answer": 1,
+      "hint": "Leiber and Stoller originally wrote it in 1952 as 'K.C. Loving'.",
+      "fact": "Harrison recorded 'Kansas City' in just 30 minutes for $40 in Harlem."
+    },
+    {
+      "q": "Which 1957 hit by The Rays was inspired by looking at window shades in the evening?",
+      "choices": [
+        "Silhouettes",
+        "Could This Be Magic",
+        "In the Still of the Night",
+        "A Thousand Miles Away"
+      ],
+      "answer": 0,
+      "hint": "Took a walk and passed your house late last night...",
+      "fact": "Herman's Hermits later scored a Top 5 cover of 'Silhouettes' in 1965."
+    },
+    {
+      "q": "Which 1958 hit by Chuck Berry celebrated a teenager's dream of seeing all her favorite rock stars?",
+      "choices": [
+        "Memphis, Tennessee",
+        "Reelin' and Rockin'",
+        "Sweet Little Sixteen",
+        "School Days"
+      ],
+      "answer": 2,
+      "hint": "The Beach Boys later borrowed its exact melody for 'Surfin' U.S.A.'!",
+      "fact": "After a brief dispute, Chuck Berry was added as the sole official songwriter credit on 'Surfin' U.S.A.'.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1958 smash by Bobby Darin started with him hopping out of the bathtub?",
+      "choices": [
+        "Dream Lover",
+        "Queen of the Hop",
+        "Beyond the Sea",
+        "Splish Splash"
+      ],
+      "answer": 3,
+      "hint": "He wrote it in 12 minutes with DJ Murray the K's mother on a bet!",
+      "fact": "'Splish Splash' became Bobby Darin's very first Top 10 hit and launched his career.",
+      "singer": "bobby-darin",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1957 hit by Pat Boone was a #1 ballad from a movie of the same name?",
+      "choices": [
+        "Love Letters in the Sand",
+        "April Love",
+        "Bernadine",
+        "Moody River"
+      ],
+      "answer": 0,
+      "hint": "On a day like today we pass the time away...",
+      "fact": "Pat Boone was the #2 charting pop artist of the entire 1950s behind only Elvis Presley.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1958 novelty smash by The Playmates featured a little Nash Rambler racing a sleek Cadillac?",
+      "choices": [
+        "Beep Beep",
+        "Hot Rod Lincoln",
+        "Transfusion",
+        "Maybellene"
+      ],
+      "answer": 0,
+      "hint": "The song speeds up faster and faster until the Rambler driver yells 'How do I get this car out of second gear?!'",
+      "fact": "'Beep Beep' zoomed all the way to #4 on the Billboard Hot 100."
+    },
+    {
+      "q": "Which 1959 ballad by Frankie Avalon spent five weeks at #1 and asked a mythical goddess to send him a love?",
+      "choices": [
+        "Venus",
+        "DeDe Dinah",
+        "Bobby Sox to Stockings",
+        "Why"
+      ],
+      "answer": 0,
+      "hint": "Goddess of love that you are, surely the things I ask can't be too great a task!",
+      "fact": "Frankie Avalon came out of Philadelphia's Chancellor Records alongside teen idol Fabian."
+    },
+    {
+      "q": "Which 1957 hit by Sonny James and covered by Tab Hunter was a huge #1 smash celebrating first love?",
+      "choices": [
+        "Tammy",
+        "Chances Are",
+        "Young Love",
+        "Moments to Remember"
+      ],
+      "answer": 2,
+      "hint": "They say for every boy and girl there's just one love in this whole world.",
+      "fact": "Both Sonny James's country original and Tab Hunter's pop cover hit #1 in early 1957."
+    },
+    {
+      "q": "Which silky-voiced ballad singer scored massive 1957-58 hits with 'Chances Are', 'It's Not for Me to Say', and 'Wonderful! Wonderful!'?",
+      "choices": [
+        "Johnny Mathis",
+        "Nat King Cole",
+        "Andy Williams",
+        "Tony Bennett"
+      ],
+      "answer": 0,
+      "hint": "His 1958 'Johnny's Greatest Hits' spent an astonishing 490 weeks on the Billboard album chart!",
+      "fact": "Before choosing music, Johnny Mathis was a star high jumper who was invited to the 1956 U.S. Olympic trials."
+    },
+    {
+      "q": "Which 1954 smash by Rosemary Clooney - aunt of actor George Clooney - told listeners to 'Come On-a My House' or celebrate an Italian dance?",
+      "choices": [
+        "Half as Much",
+        "Mambo Italiano",
+        "Hey There",
+        "Tenderly"
+      ],
+      "answer": 1,
+      "hint": "Hey mambo, mambo italiano!",
+      "fact": "Bob Merrill wrote 'Mambo Italiano' on a napkin in an Italian restaurant in New York."
+    },
+    {
+      "q": "Which 1953 #1 hit by Tony Bennett became his very first million-selling signature song of the decade?",
+      "choices": [
+        "Stranger in Paradise",
+        "Cold, Cold Heart",
+        "Rags to Riches",
+        "I Left My Heart in San Francisco"
+      ],
+      "answer": 2,
+      "hint": "I know I'd go from this to that if you would only say you care.",
+      "fact": "The song opens Martin Scorsese's classic mob movie 'Goodfellas'."
+    },
+    {
+      "q": "Which 1958 hit by Conway Twitty was actually a rock and roll #1 before he became a country superstar?",
+      "choices": [
+        "Mona Lisa",
+        "Lonely Blue Boy",
+        "Hello Darlin'",
+        "It's Only Make Believe"
+      ],
+      "answer": 3,
+      "hint": "People see us everywhere, they think you really care...",
+      "fact": "Born Harold Jenkins, he picked his stage name from Conway, Arkansas and Twitty, Texas on a road map."
+    },
+    {
+      "q": "Which 1955 #1 hit by Bill Hayes sparked a nationwide coonskin-cap craze?",
+      "choices": [
+        "High Noon",
+        "The Ballad of Davy Crockett",
+        "Rawhide",
+        "Sixteen Tons"
+      ],
+      "answer": 1,
+      "hint": "Born on a mountaintop in Tennessee, greenest state in the land of the free!",
+      "fact": "Three different versions of 'The Ballad of Davy Crockett' were in the Top 10 at the exact same time in 1955."
+    },
+    {
+      "q": "Which 1957 Top 10 hit by The Bobbettes was written by five Harlem schoolgirls about their fifth-grade teacher?",
+      "choices": [
+        "Chantilly Lace",
+        "Mr. Lee",
+        "Maybe",
+        "Lollipop"
+      ],
+      "answer": 1,
+      "hint": "One, two, three, look at...",
+      "fact": "The Bobbettes were between 11 and 15 years old when 'Mr. Lee' hit #6 on the pop chart!"
+    },
+    {
+      "q": "Which 1957 hit by Buddy Holly & The Crickets took its title from John Wayne's catchphrase in the movie 'The Searchers'?",
+      "choices": [
+        "Not Fade Away",
+        "Oh, Boy!",
+        "Everyday",
+        "That'll Be the Day"
+      ],
+      "answer": 3,
+      "hint": "John Wayne kept saying it throughout the 1956 Western after Buddy and his friends watched it at a theater.",
+      "fact": "It was the very first song The Quarrymen (teenage John Lennon and Paul McCartney) ever recorded on a demo disc.",
+      "singer": "buddy-holly",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "What legendary impromptu December 1956 Sun Records jam session brought Elvis, Johnny Cash, Jerry Lee Lewis, and Carl Perkins together?",
+      "choices": [
+        "The Million Dollar Quartet",
+        "The Sun All-Stars",
+        "The Rockabilly Summit",
+        "The Memphis Four"
+      ],
+      "answer": 0,
+      "hint": "Sam Phillips left the studio tape recorder running while they sang gospel and country tunes around the piano.",
+      "fact": "The historic session was later turned into a hit Tony-winning Broadway musical.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    }
+  ],
+  "50s-hard": [
+    {
+      "q": "Who recorded the original 1952 R&B version of 'Hound Dog' four years before Elvis Presley made it a pop phenomenon?",
+      "choices": [
+        "Big Mama Thornton",
+        "Etta James",
+        "LaVern Baker",
+        "Ruth Brown"
+      ],
+      "answer": 0,
+      "hint": "Leiber and Stoller wrote the song specifically for her booming blues voice in Los Angeles.",
+      "fact": "Big Mama Thornton's version spent seven weeks at #1 on the R&B chart in 1953.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Who was Fats Domino's legendary New Orleans bandleader, trumpeter, producer, and songwriting partner?",
+      "choices": [
+        "Professor Longhair",
+        "Dave Bartholomew",
+        "Cosimo Matassa",
+        "Allen Toussaint"
+      ],
+      "answer": 1,
+      "hint": "He co-wrote 'Ain't That a Shame', 'I'm Walkin'', and 'Walking to New Orleans'.",
+      "fact": "Dave Bartholomew shaped the entire New Orleans R&B sound at J&M Studio.",
+      "singer": "fats-domino",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which pioneering New Orleans recording engineer built J&M Studio, where Fats Domino, Little Richard, and Ray Charles cut classics?",
+      "choices": [
+        "Norman Petty",
+        "Sam Phillips",
+        "Cosimo Matassa",
+        "Tom Dowd"
+      ],
+      "answer": 2,
+      "hint": "He opened the tiny studio at the back of his family's appliance shop on Rampart Street in 1945.",
+      "fact": "Cosimo Matassa was inducted into the Rock and Roll Hall of Fame in 2012.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which guitarist played the iconic rockabilly leads on Elvis Presley's Sun Records sessions and 'Heartbreak Hotel'?",
+      "choices": [
+        "Grady Martin",
+        "Scotty Moore",
+        "James Burton",
+        "Cliff Gallup"
+      ],
+      "answer": 1,
+      "hint": "He teamed with upright bassist Bill Black and drummer D.J. Fontana.",
+      "fact": "Keith Richards once said that hearing Scotty Moore's solo on 'Heartbreak Hotel' made him pick up a guitar.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which pianist actually led the trio that originally hired Chuck Berry in St. Louis before Berry became the star?",
+      "choices": [
+        "Johnnie Johnson",
+        "Ike Turner",
+        "Pinetop Perkins",
+        "Otis Spann"
+      ],
+      "answer": 0,
+      "hint": "Chuck Berry's immortal 'Johnny B. Goode' was partly inspired by him!",
+      "fact": "Johnnie Johnson's boogie-woogie piano drove 'Roll Over Beethoven', 'School Days', and 'Carol'.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which legendary session drummer played the pounding backbeat on Little Richard's 'Tutti Frutti' and Fats Domino's 'I'm Walkin''?",
+      "choices": [
+        "D.J. Fontana",
+        "Hal Blaine",
+        "Earl Palmer",
+        "Al Jackson Jr."
+      ],
+      "answer": 2,
+      "hint": "He helped transition jazz shuffle drumming into the straight eighth-note rock and roll beat.",
+      "fact": "Earl Palmer later moved to Los Angeles and became a founding pillar of the Wrecking Crew.",
+      "singer": "fats-domino",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which songwriter wrote BOTH 'Don't Be Cruel' and 'All Shook Up' for Elvis Presley, plus 'Great Balls of Fire'?",
+      "choices": [
+        "Charlie Singleton",
+        "Doc Pomus",
+        "Winfield Scott",
+        "Otis Blackwell"
+      ],
+      "answer": 3,
+      "hint": "Elvis never actually met him in person, yet copied his vocal demos almost note for note!",
+      "fact": "Blackwell also co-wrote 'Fever' under the pseudonym John Davenport.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "What 1951 Jackie Brenston record, produced by Sam Phillips and led by Ike Turner's band, is often called the very first rock and roll record?",
+      "choices": [
+        "Sixty Minute Man",
+        "Fat Man",
+        "Good Rockin' Tonight",
+        "Rocket 88"
+      ],
+      "answer": 3,
+      "hint": "It celebrated a sleek new Oldsmobile V-8 car and featured a distorted amp damaged on the drive to Memphis.",
+      "fact": "Guitarist Willie Kizart stuffed newspaper into his torn speaker cone, accidentally inventing fuzzy rock guitar."
+    },
+    {
+      "q": "Which 1951 jump-blues smash by Billy Ward and His Dominoes featured Clyde McPhatter and crossed over to pop radio?",
+      "choices": [
+        "Sh-Boom",
+        "Sixty Minute Man",
+        "Gee",
+        "Crying in the Chapel"
+      ],
+      "answer": 1,
+      "hint": "Bass singer Bill Brown sang the boastful lead vocal.",
+      "fact": "It spent 14 weeks at #1 on the R&B chart and paved the way for 1950s doo-wop."
+    },
+    {
+      "q": "Which 1953 vocal group hit by The Orioles became the first R&B record to break big on white pop radio with 'Crying in the Chapel'?",
+      "choices": [
+        "The Ravens",
+        "The Clovers",
+        "The Spaniels",
+        "The Orioles"
+      ],
+      "answer": 3,
+      "hint": "Lead singer Sonny Til was from Baltimore and named the group after Maryland's state bird.",
+      "fact": "Elvis Presley later took his gospel cover of 'Crying in the Chapel' to #3 in 1965.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1953 single by The Crows is widely recognized alongside 'Sh-Boom' as one of the very first uptempo rock doo-wop hits?",
+      "choices": [
+        "Earth Angel",
+        "Sincerely",
+        "Goodnight, Sweetheart, Goodnight",
+        "Gee"
+      ],
+      "answer": 3,
+      "hint": "The group recorded it in a single session on Rama Records in New York.",
+      "fact": "The Beach Boys later recorded a loving vocal homage to 'Gee' during their 'Smile' sessions.",
+      "singer": "beach-boys",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which two members of The Robins split off in 1955 with Leiber and Stoller to form The Coasters?",
+      "choices": [
+        "Billy Guy and Cornell Gunter",
+        "Tony Williams and Zola Taylor",
+        "Carl Gardner and Bobby Nunn",
+        "Clyde McPhatter and Bill Pinkney"
+      ],
+      "answer": 2,
+      "hint": "The Robins had just scored a hit with 'Smokey Joe's Cafe' on the West Coast.",
+      "fact": "They took the name 'The Coasters' as a nod to moving from the West Coast to Atlantic Records."
+    },
+    {
+      "q": "Which guitarist played the scorching, blistering rockabilly solos on Gene Vincent's 'Be-Bop-A-Lula' and 'Race with the Devil'?",
+      "choices": [
+        "Cliff Gallup",
+        "James Burton",
+        "Link Wray",
+        "Scotty Moore"
+      ],
+      "answer": 0,
+      "hint": "Jeff Beck later recorded an entire tribute album ('Crazy Legs') dedicated to his playing.",
+      "fact": "Gallup hated touring and left the Blue Caps after less than a year to stay home in Virginia."
+    },
+    {
+      "q": "Which teenage guitar prodigy from Louisiana played the stinging Telecaster riff on Dale Hawkins's 1957 classic 'Susie Q'?",
+      "choices": [
+        "James Burton",
+        "Roy Buchanan",
+        "Duane Eddy",
+        "Lonnie Mack"
+      ],
+      "answer": 0,
+      "hint": "He immediately got hired by Ricky Nelson and later became Elvis Presley's lead guitarist in Las Vegas!",
+      "fact": "James Burton was only 17 years old when he played on 'Susie Q'."
+    },
+    {
+      "q": "Who produced Buddy Holly's classic recordings like 'That'll Be the Day' and 'Peggy Sue' in Clovis, New Mexico?",
+      "choices": [
+        "Owen Bradley",
+        "Chet Atkins",
+        "Norman Petty",
+        "Sam Phillips"
+      ],
+      "answer": 2,
+      "hint": "He also played celesta on 'Everyday' and gave Buddy unlimited studio time to experiment with overdubbing.",
+      "fact": "Norman Petty's Clovis studio is still preserved today as a rock and roll landmark.",
+      "singer": "buddy-holly",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1957 R&B vocal group originally recorded 'Dedicated to the One I Love' before The Shirelles and The Mamas & the Papas made it huge?",
+      "choices": [
+        "The Flamingos",
+        "The Spaniels",
+        "The Dells",
+        "The '5' Royales"
+      ],
+      "answer": 3,
+      "hint": "Guitarist Lowman Pauling co-wrote the song and also wrote 'Think', later covered by James Brown.",
+      "fact": "The '5' Royales were inducted into the Rock and Roll Hall of Fame in 2015."
+    },
+    {
+      "q": "Which 1954 smash by The Spaniels became the ultimate closing-time slow dance song of the 1950s?",
+      "choices": [
+        "Pledging My Love",
+        "Goodnight, Sweetheart, Goodnight",
+        "A Thousand Miles Away",
+        "In the Still of the Night"
+      ],
+      "answer": 1,
+      "hint": "Lead singer Pookie Hudson and the group hailed from Gary, Indiana.",
+      "fact": "Its unforgettable bass intro ('Bum-ba-da-bum-ba-da-bum') has closed countless oldies dances."
+    },
+    {
+      "q": "Which 1956 doo-wop classic by The Heartbeats inspired the title of a famous 1950s radio show and featured James 'Shep' Sheppard?",
+      "choices": [
+        "Could This Be Magic",
+        "Story Untold",
+        "Over the Mountain, Across the Sea",
+        "A Thousand Miles Away"
+      ],
+      "answer": 3,
+      "hint": "Shep wrote it after his girlfriend moved away to Texas - and later wrote a sequel called 'Daddy's Home'!",
+      "fact": "'Daddy's Home' by Shep and the Limelites hit #2 in 1961."
+    },
+    {
+      "q": "Which 1956 single by The Teenagers was actually written in part by original members Jimmy Merchant and Herman Santiago before Frankie Lymon sang it?",
+      "choices": [
+        "The ABC's of Love",
+        "I Promise to Remember",
+        "Goody Goody",
+        "Why Do Fools Fall in Love"
+      ],
+      "answer": 3,
+      "hint": "Producer George Goldner auditioned the group in New York and immediately put 13-year-old Frankie on lead.",
+      "fact": "Decades later, a federal court restored songwriting royalties to the surviving Teenagers."
+    },
+    {
+      "q": "Which 1954 song by Guitar Slim became Specialty Records' first million-seller and featured a young Ray Charles on piano and arrangement?",
+      "choices": [
+        "Lawdy Miss Clawdy",
+        "I've Got a Woman",
+        "Reconsider Baby",
+        "The Things That I Used to Do"
+      ],
+      "answer": 3,
+      "hint": "Guitar Slim wore bright red suits and used a 200-foot guitar cord to walk out into the street while playing!",
+      "fact": "Ray Charles traveled to New Orleans to arrange the session, which topped the R&B chart for six weeks.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1954 Ray Charles song transformed the gospel hymn 'It Must Be Jesus' into the blueprint for modern soul music?",
+      "choices": [
+        "I Got a Woman",
+        "Drown in My Own Tears",
+        "Night Time Is the Right Time",
+        "Hallelujah I Love Her So"
+      ],
+      "answer": 0,
+      "hint": "It was recorded at a radio station studio in Atlanta for Atlantic Records.",
+      "fact": "Elvis Presley loved 'I Got a Woman' so much he cut his own version on his very first RCA album.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 smash by Mickey & Sylvia featured a hypnotic guitar riff originally played by Bo Diddley's bandmate Jody Williams?",
+      "choices": [
+        "I'm a Man",
+        "Love Is Strange",
+        "Stagger Lee",
+        "Searchin'"
+      ],
+      "answer": 1,
+      "hint": "'How do you call your loverboy?' - 'Come here, loverboy!'",
+      "fact": "Sylvia Robinson later co-founded Sugar Hill Records and produced hip-hop's first big hit, 'Rapper's Delight'.",
+      "singer": "bo-diddley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1955 ballad by Johnny Ace became a massive posthumous R&B #1 after his tragic backstage accident on Christmas Day 1954?",
+      "choices": [
+        "Pledging My Love",
+        "Only You",
+        "Hearts of Stone",
+        "Earth Angel"
+      ],
+      "answer": 0,
+      "hint": "Forever my darling, our love will be true...",
+      "fact": "Elvis Presley, Emmylou Harris, and Roy Orbison all later recorded tributes to 'Pledging My Love'.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which rockabilly queen recorded fierce 1950s sides like 'Fujiyama Mama' and 'Let's Have a Party'?",
+      "choices": [
+        "Wanda Jackson",
+        "Brenda Lee",
+        "Patsy Cline",
+        "Janis Martin"
+      ],
+      "answer": 0,
+      "hint": "Elvis Presley personally encouraged her to switch from country to rockabilly while they toured together in 1955.",
+      "fact": "Wanda Jackson is hailed as the 'Queen of Rockabilly' and entered the Rock Hall in 2009."
+    },
+    {
+      "q": "Which 1957 #1 hit by The Crickets was actually credited to 'The Crickets' while 'Peggy Sue' was credited to 'Buddy Holly' solo?",
+      "choices": [
+        "That'll Be the Day",
+        "Maybe Baby",
+        "Oh, Boy!",
+        "Rave On"
+      ],
+      "answer": 0,
+      "hint": "Buddy signed two separate contracts (Brunswick for The Crickets, Coral for himself) so he could release twice as many singles!",
+      "fact": "Both labels were subsidiaries of Decca Records, which Buddy had previously been dropped by in Nashville.",
+      "singer": "buddy-holly",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which legendary Atlantic Records studio engineer pioneered 8-track stereo recording in the late 1950s for Ray Charles and Bobby Darin?",
+      "choices": [
+        "Phil Spector",
+        "George Martin",
+        "Jerry Wexler",
+        "Tom Dowd"
+      ],
+      "answer": 3,
+      "hint": "Before entering the music business, he worked as a young physicist on the Manhattan Project!",
+      "fact": "Tom Dowd later engineered classics for Aretha Franklin, Otis Redding, Cream, and the Allman Brothers.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1959 organ instrumental by Dave 'Baby' Cortez became the first rock-era #1 hit led by an electronic organ?",
+      "choices": [
+        "Green Onions",
+        "The Happy Organ",
+        "Red River Rock",
+        "Tequila"
+      ],
+      "answer": 1,
+      "hint": "It was recorded on a Hammond B-3 in New York and knocked Frankie Avalon's 'Venus' off #1.",
+      "fact": "Cortez originally played piano on the track before switching to a Hammond organ at the last minute."
+    },
+    {
+      "q": "Which 1959 instrumental by Johnny and the Hurricanes turned a traditional cowboy folk tune into a rocking saxophone smash?",
+      "choices": [
+        "Walk, Don't Run",
+        "Red River Rock",
+        "Raunchy",
+        "Rebel-'Rouser"
+      ],
+      "answer": 1,
+      "hint": "It rocked up 'Red River Valley' out of Toledo, Ohio.",
+      "fact": "Johnny and the Hurricanes were massive in Europe, where a young Beatles briefly opened for them in Hamburg.",
+      "singer": "the-beatles",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1957 guitar instrumental by Bill Justis was Sun Records' biggest non-vocal hit and helped George Harrison learn guitar?",
+      "choices": [
+        "Raunchy",
+        "Rumble",
+        "Sleep Walk",
+        "Honky Tonk"
+      ],
+      "answer": 0,
+      "hint": "Its twangy, bendy main riff was played by session guitarist Sid Manker.",
+      "fact": "Teenage George Harrison famously played 'Raunchy' on the upper deck of a Liverpool bus to audition for John Lennon!"
+    },
+    {
+      "q": "Which 1956 instrumental by Bill Doggett stayed at #1 on the R&B chart for 13 weeks with Billy Butler's hypnotic guitar riff?",
+      "choices": [
+        "Night Train",
+        "Honky Tonk (Parts 1 & 2)",
+        "Raunchy",
+        "Tequila"
+      ],
+      "answer": 1,
+      "hint": "Because it was too long for one side of a 45 RPM single, King Records split it across Part 1 and Part 2.",
+      "fact": "Clifford Scott played the iconic honking tenor saxophone solo on Part 2."
+    },
+    {
+      "q": "Which 1955 Little Richard hit was actually recorded at Cosimo Matassa's studio with producer Robert 'Bumps' Blackwell?",
+      "choices": [
+        "Blueberry Hill",
+        "Maybellene",
+        "Blue Suede Shoes",
+        "Tutti Frutti"
+      ],
+      "answer": 3,
+      "hint": "Songwriter Dorothy LaBostrie had to quickly clean up Richard's risqué original lyrics in 15 minutes during a lunch break!",
+      "fact": "Richard recorded the hit in just three takes with only 15 minutes of studio time left.",
+      "singer": "little-richard",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 doo-wop song by The Cadillacs featured synchronized choreography that inspired generations of Motown groups?",
+      "choices": [
+        "Why Do Fools Fall in Love",
+        "Gee",
+        "Speedoo",
+        "Get a Job"
+      ],
+      "answer": 2,
+      "hint": "Well, they often call me...",
+      "fact": "Lead singer Earl Carroll's real nickname was 'Speedo', and choreographer Cholly Atkins designed their slick steps."
+    },
+    {
+      "q": "Which 1957 hit by Johnnie & Joe was written by a young woman singing a duet with her label's A&R man?",
+      "choices": [
+        "A Thousand Miles Away",
+        "Over the Mountain; Across the Sea",
+        "Come Go with Me",
+        "Love Is Strange"
+      ],
+      "answer": 1,
+      "hint": "Johnnie Louise Richardson and Joe Rivers recorded it in the Bronx for J&S Records.",
+      "fact": "Bobby Vinton later scored a Top 25 cover of 'Over the Mountain' in 1963."
+    },
+    {
+      "q": "Which 1956 rockabilly classic by Sanford Clark featured Al Casey's spooky guitar riff and was produced by Lee Hazlewood?",
+      "choices": [
+        "The Fool",
+        "Folsom Prison Blues",
+        "Susie Q",
+        "Mystery Train"
+      ],
+      "answer": 0,
+      "hint": "It was recorded in Phoenix, Arizona on Dot Records and cracked the Top 10.",
+      "fact": "Elvis Presley loved 'The Fool' so much he recorded his own cover of it in 1970.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1955 Elvis Presley Sun single was a haunting cover of Junior Parker's blues song about a 'sixteen coaches long' locomotive?",
+      "choices": [
+        "Good Rockin' Tonight",
+        "Mystery Train",
+        "That's All Right",
+        "Baby Let's Play House"
+      ],
+      "answer": 1,
+      "hint": "It was Elvis's fifth and final single released on Sun Records.",
+      "fact": "Critics frequently call Elvis's 'Mystery Train' the pinnacle of 1950s rockabilly.",
+      "singer": "elvis-presley",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 song by The Dells became their first R&B hit - and then an even bigger Top 10 smash when they re-recorded it in 1969?",
+      "choices": [
+        "Oh, What a Night",
+        "Stay in My Corner",
+        "Sincerely",
+        "Earth Angel"
+      ],
+      "answer": 0,
+      "hint": "They formed in Harvey, Illinois in 1952 and stayed together for nearly 60 years.",
+      "fact": "The Dells recorded for Chicago's legendary Vee-Jay Records."
+    },
+    {
+      "q": "Which 1958 smash by The Champs had a future founding member of Seals & Crofts playing guitar on the road?",
+      "choices": [
+        "Sleep Walk",
+        "Tequila",
+        "Pipeline",
+        "Rumble"
+      ],
+      "answer": 1,
+      "hint": "Both Jim Seals and Dash Crofts joined The Champs right after 'Tequila' hit #1, alongside a young Glen Campbell!",
+      "fact": "Glen Campbell also played lead guitar in The Champs in 1960 before becoming a Wrecking Crew legend."
+    },
+    {
+      "q": "Which 1955 hit by LaVern Baker was blatantly copied note-for-note by Georgia Gibbs, prompting Baker to lobby Congress to change copyright law?",
+      "choices": [
+        "Jim Dandy",
+        "Saved",
+        "Tweedlee Dee",
+        "I Cried a Tear"
+      ],
+      "answer": 2,
+      "hint": "Georgia Gibbs even hired the exact same studio musicians to mimic LaVern's arrangement!",
+      "fact": "LaVern Baker's fight drew national attention to how Black R&B artists were being undercut by pop covers."
+    },
+    {
+      "q": "Which 1956 hit by The Five Satins was actually released as the B-side to 'The Jones Girl' before DJs flipped it over?",
+      "choices": [
+        "I'll Be Seeing You",
+        "To the Aisle",
+        "In the Still of the Night",
+        "Shadows"
+      ],
+      "answer": 2,
+      "hint": "Even though it only peaked at #24 originally, it became the most beloved doo-wop ballad in history.",
+      "fact": "Lead singer Fred Parris was stationed in Japan with the U.S. Army when the song blew up back home in Connecticut."
+    },
+    {
+      "q": "Which 1957 hit by Buddy Knox became the first #1 rock and roll single written and performed by the artist himself?",
+      "choices": [
+        "Peggy Sue",
+        "Party Doll",
+        "Susie Q",
+        "Hula Love"
+      ],
+      "answer": 1,
+      "hint": "He recorded it in Norman Petty's studio in Clovis, New Mexico just before Buddy Holly arrived there!",
+      "fact": "Its success directly convinced Buddy Holly to drive across the Texas border to record with Norman Petty.",
+      "singer": "buddy-holly",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1958 song by Jack Scott featured backing harmonies by The Chantones and hit #3 pop?",
+      "choices": [
+        "Goodbye Baby",
+        "My True Love",
+        "Burning Bridges",
+        "What in the World's Come Over You"
+      ],
+      "answer": 1,
+      "hint": "He was a deep-voiced Canadian-born rocker from Detroit who scored 19 chart hits in just 41 months.",
+      "fact": "Jack Scott had more Billboard Top 40 hits in 1958-60 than almost any solo rocker besides Elvis.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1956 song by Frankie Lymon and the Teenagers was featured in the movie 'Rock, Rock, Rock'?",
+      "choices": [
+        "Goody Goody",
+        "Little Bitty Pretty One",
+        "I'm Not a Juvenile Delinquent",
+        "Why Do Fools Fall in Love"
+      ],
+      "answer": 2,
+      "hint": "The movie also featured Chuck Berry, Johnny Burnette, and a teenage Tuesday Weld!",
+      "fact": "Connie Francis actually provided the singing voice dubbed over Tuesday Weld in the film."
+    },
+    {
+      "q": "Which 1957 hit by The Tune Weavers was recorded in Boston and featured Margo Sylvia's breezy lead vocal?",
+      "choices": [
+        "Tears on My Pillow",
+        "Little Star",
+        "16 Candles",
+        "Happy, Happy Birthday Baby"
+      ],
+      "answer": 3,
+      "hint": "It peaked at #5 on the pop chart and became a bittersweet classic.",
+      "fact": "Margo Sylvia wrote the song at her kitchen table after a breakup."
+    },
+    {
+      "q": "Which 1958 smash by Little Anthony and the Imperials became their breakout doo-wop masterpiece?",
+      "choices": [
+        "Hurt So Bad",
+        "Shimmy, Shimmy, Ko-Ko-Bop",
+        "Tears on My Pillow",
+        "Goin' Out of My Head"
+      ],
+      "answer": 2,
+      "hint": "DJ Alan Freed nicknamed lead singer Anthony Gourdine 'Little Anthony' on the air.",
+      "fact": "They were originally called The Chesters before signing with End Records in Brooklyn."
+    },
+    {
+      "q": "Which dreamy 1959 doo-wop lullaby by The Mystics was co-written by Doc Pomus and Mort Shuman?",
+      "choices": [
+        "Hushabye",
+        "Save the Last Dance for Me",
+        "A Teenager in Love",
+        "This Magic Moment"
+      ],
+      "answer": 0,
+      "hint": "Ooh-ooh, pillow, oooh-ooh... The Beach Boys later covered it on 'All Summer Long'!",
+      "fact": "Doc Pomus and Mort Shuman also wrote 'A Teenager in Love' the very same year."
+    },
+    {
+      "q": "Which 1957 hit by Slim Harpo from Baton Rouge introduced his laid-back 'swamp blues' harmonica style?",
+      "choices": [
+        "Baby Scratch My Back",
+        "Rainin' in My Heart",
+        "Got Love If You Want It",
+        "I'm a King Bee"
+      ],
+      "answer": 3,
+      "hint": "The Rolling Stones covered 'I'm a King Bee' on their very first album in 1964.",
+      "fact": "Slim Harpo worked as a truck driver and longshoreman in Louisiana even after scoring R&B hits."
+    },
+    {
+      "q": "Which 1958 Chuck Berry classic was famously inspired by the sound of a freight train and featured his crisp double-stop guitar intro?",
+      "choices": [
+        "Almost Grown",
+        "Little Queenie",
+        "Johnny B. Goode",
+        "Back in the U.S.A."
+      ],
+      "answer": 2,
+      "hint": "Its original lyric said 'That little colored boy could play' before Berry changed it to 'country boy' for radio play.",
+      "fact": "The opening riff is an homage to Carl Hogan's guitar intro on Louis Jordan's 1946 hit 'Ain't That Just Like a Woman'.",
+      "singer": "chuck-berry",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1956 rockabilly trio from Memphis cut the wild, distorted classic 'The Train Kept A-Rollin''?",
+      "choices": [
+        "The Crickets",
+        "The Johnny Burnette Trio",
+        "The Comets",
+        "The Blue Caps"
+      ],
+      "answer": 1,
+      "hint": "Lead guitarist Paul Burlison got a fuzzy tone after accidentally dropping his amplifier and loosening a vacuum tube!",
+      "fact": "The Yardbirds, Led Zeppelin, and Aerosmith all later covered their raging arrangement."
+    },
+    {
+      "q": "Which 1959 smash by Santo & Johnny was written after they were kept awake by insomnia in Brooklyn?",
+      "choices": [
+        "Sleep Walk",
+        "Tear Drop",
+        "Caravan",
+        "Deep Sleep"
+      ],
+      "answer": 0,
+      "hint": "Their mother actually paid for them to cut a demo acetate after hearing them practice in the basement.",
+      "fact": "They played a custom triple-neck Fender Stringmaster steel guitar."
+    },
+    {
+      "q": "Which 1958 smash by The Chantels was produced by Richard Barrett and became one of the very first major girl-group hits?",
+      "choices": [
+        "Look in My Eyes",
+        "Will You Love Me Tomorrow",
+        "Maybe",
+        "He's Gone"
+      ],
+      "answer": 2,
+      "hint": "16-year-old Arlene Smith sang the soaring, church-trained lead vocal.",
+      "fact": "The Chantels were five Catholic schoolgirls from the Bronx who named themselves after St. Francis de Chantal."
+    }
+  ],
+  "60s-easy": [
     {
       "q": "On February 9, 1964, an estimated 73 million Americans watched The Beatles make their U.S. TV debut on which show?",
       "choices": [
@@ -1914,7 +2566,1279 @@ window.TRIVIA_BANK = {
       "fact": "Over 400,000 people attended Woodstock, featuring Jimi Hendrix, Janis Joplin, Santana, and The Who."
     }
   ],
-  "60s-nfl": [
+  "60s-medium": [
+    {
+      "q": "Which Motown singer-songwriter fronted The Miracles on 'Shop Around', 'You've Really Got a Hold on Me', and 'The Tracks of My Tears'?",
+      "choices": [
+        "Levi Stubbs",
+        "Marvin Gaye",
+        "Smokey Robinson",
+        "David Ruffin"
+      ],
+      "answer": 2,
+      "hint": "Bob Dylan famously called him 'America's greatest living poet'.",
+      "fact": "'Shop Around' in 1960 was Motown Records' very first million-selling single."
+    },
+    {
+      "q": "Which Memphis instrumental quartet recorded the greasy 1962 Hammond organ classic 'Green Onions'?",
+      "choices": [
+        "The Ventures",
+        "The Champs",
+        "Booker T. & the M.G.'s",
+        "The Meters"
+      ],
+      "answer": 2,
+      "hint": "They also served as the legendary house band for Stax Records.",
+      "fact": "Booker T. Jones was only a 17-year-old high school student when he recorded 'Green Onions'."
+    },
+    {
+      "q": "Which dynamic soul duo shouted 'Play it, Steve!' on their 1967 Stax classic 'Soul Man'?",
+      "choices": [
+        "Sam & Dave",
+        "Simon & Garfunkel",
+        "Ike & Tina Turner",
+        "The Righteous Brothers"
+      ],
+      "answer": 0,
+      "hint": "Isaac Hayes and David Porter wrote 'Soul Man' and 'Hold On, I'm Comin'' for them.",
+      "fact": "The Blues Brothers (John Belushi & Dan Aykroyd) turned 'Soul Man' into a hit all over again in 1978."
+    },
+    {
+      "q": "Which gravelly-voiced soul powerhouse recorded 'In the Midnight Hour' and 'Mustang Sally' in the mid-1960s?",
+      "choices": [
+        "Otis Redding",
+        "Wilson Pickett",
+        "Joe Tex",
+        "Arthur Conley"
+      ],
+      "answer": 1,
+      "hint": "His nickname was 'The Wicked Pickett'.",
+      "fact": "Pickett co-wrote 'In the Midnight Hour' with guitarist Steve Cropper in a Memphis motel room."
+    },
+    {
+      "q": "Which British rock band smashed the 1964 charts with the crunchy power-chord anthem 'You Really Got Me'?",
+      "choices": [
+        "The Who",
+        "The Yardbirds",
+        "The Dave Clark Five",
+        "The Kinks"
+      ],
+      "answer": 3,
+      "hint": "Brothers Ray and Dave Davies led the band from North London.",
+      "fact": "Dave Davies famously sliced his tiny green Elpico amplifier speaker cone with a razor blade to create that raw fuzz sound."
+    },
+    {
+      "q": "Which 1965 rock anthem by The Who featured Roger Daltrey's iconic stuttering vocals and Pete Townshend's windmill guitar?",
+      "choices": [
+        "I Can See for Miles",
+        "My Generation",
+        "Magic Bus",
+        "Pinball Wizard"
+      ],
+      "answer": 1,
+      "hint": "People try to put us d-down...",
+      "fact": "John Entwistle played one of the earliest famous bass guitar solos in rock history on 'My Generation'."
+    },
+    {
+      "q": "Which 1961 blues-soul wedding classic by Etta James begins with sweeping violins and 'At last, my love has come along'?",
+      "choices": [
+        "I'd Rather Go Blind",
+        "Something's Got a Hold on Me",
+        "At Last",
+        "Tell Mama"
+      ],
+      "answer": 2,
+      "hint": "Glenn Miller had originally recorded it in 1942 before Etta made it immortal at Chess Records.",
+      "fact": "Etta James's 'At Last' was inducted into the Grammy Hall of Fame in 1999."
+    },
+    {
+      "q": "Which 1964 Motown #1 by Mary Wells was written and produced by Smokey Robinson and became her signature song?",
+      "choices": [
+        "Baby Love",
+        "Two Lovers",
+        "You Beat Me to the Punch",
+        "My Guy"
+      ],
+      "answer": 3,
+      "hint": "Nothing you could say could tear me away from...",
+      "fact": "The Beatles loved Mary Wells so much they personally invited her to open their 1964 UK tour.",
+      "singer": "the-beatles",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1965 Bob Dylan masterpiece broke radio rules at over six minutes long and opened with a crisp snare crack?",
+      "choices": [
+        "Mr. Tambourine Man",
+        "Subterranean Homesick Blues",
+        "Blowin' in the Wind",
+        "Like a Rolling Stone"
+      ],
+      "answer": 3,
+      "hint": "How does it feel, to be on your own?",
+      "fact": "Session guitarist Al Kooper snuck onto the Hammond organ having barely played one before and improvised the legendary riff."
+    },
+    {
+      "q": "Which 1967 smash by The Box Tops featured 16-year-old Alex Chilton singing 'Gimme a ticket for an aeroplane'?",
+      "choices": [
+        "Cry Like a Baby",
+        "The Letter",
+        "Soul Deep",
+        "Sweet Cream Ladies"
+      ],
+      "answer": 1,
+      "hint": "At just 1 minute and 58 seconds, it was one of the shortest #1 hits of the 1960s.",
+      "fact": "Producer Dan Penn added the sound of a real jet airplane taking off in the middle of the track."
+    },
+    {
+      "q": "Which 1966 garage-rock smash by The Troggs featured an unforgettable ocarina solo?",
+      "choices": [
+        "Wild Thing",
+        "Gloria",
+        "Louie Louie",
+        "96 Tears"
+      ],
+      "answer": 0,
+      "hint": "You make my heart sing, you make everything groovy!",
+      "fact": "Jimi Hendrix famously set his guitar on fire at the Monterey Pop Festival after playing 'Wild Thing'."
+    },
+    {
+      "q": "Which 1965 hit by Sam the Sham and the Pharaohs opened with 'Uno, dos, one, two, tres, cuatro!'?",
+      "choices": [
+        "Double Shot (Of My Baby's Love)",
+        "Wooly Bully",
+        "Li'l Red Riding Hood",
+        "Hanky Panky"
+      ],
+      "answer": 1,
+      "hint": "Watch it now, watch it! Here he comes!",
+      "fact": "It was the first American rock single to sell three million copies during the British Invasion era."
+    },
+    {
+      "q": "Which 1966 song by Nancy Sinatra warned 'One of these days these boots are gonna walk all over you'?",
+      "choices": [
+        "Sugar Town",
+        "Bang Bang",
+        "Somethin' Stupid",
+        "These Boots Are Made for Walkin'"
+      ],
+      "answer": 3,
+      "hint": "Lee Hazlewood wrote it and told Frank Sinatra's daughter to sing it like 'a 16-year-old who's tough'.",
+      "fact": "That famous descending quarter-tone bass slide was played by Chuck Berghofer on an upright bass."
+    },
+    {
+      "q": "Which 1965 smash by Petula Clark celebrated heading to the bright neon lights of the city?",
+      "choices": [
+        "Downtown",
+        "My Love",
+        "I Know a Place",
+        "Don't Sleep in the Subway"
+      ],
+      "answer": 0,
+      "hint": "When you're alone and life is making you lonely, you can always go...",
+      "fact": "Petula Clark became the first British female solo singer to hit #1 on the Billboard Hot 100 in the rock era."
+    },
+    {
+      "q": "Which 1967 smash by Scottish singer Lulu was the title theme to a beloved Sidney Poitier film?",
+      "choices": [
+        "Alfie",
+        "Georgy Girl",
+        "Shout",
+        "To Sir with Love"
+      ],
+      "answer": 3,
+      "hint": "It was the #1 Billboard single of the entire year 1967!",
+      "fact": "Lulu was just 18 years old and also acted in the film alongside Sidney Poitier."
+    },
+    {
+      "q": "Which 1968 soul-pop classic by Dusty Springfield was recorded in Memphis and celebrated a preacher's kid?",
+      "choices": [
+        "Wishin' and Hopin'",
+        "Spooky",
+        "You Don't Have to Say You Love Me",
+        "Son of a Preacher Man"
+      ],
+      "answer": 3,
+      "hint": "Aretha Franklin originally passed on the song before Dusty recorded it!",
+      "fact": "The track experienced a huge revival in 1994 on the 'Pulp Fiction' soundtrack."
+    },
+    {
+      "q": "Which 1966 smash by The Lovin' Spoonful captured the sweltering heat of New York City with real car horns and jackhammers?",
+      "choices": [
+        "Daydream",
+        "Do You Believe in Magic",
+        "Summer in the City",
+        "Did You Ever Have to Make Up Your Mind?"
+      ],
+      "answer": 2,
+      "hint": "Hot town, summer in the city, back of my neck getting dirty and gritty!",
+      "fact": "John Sebastian's younger brother Mark actually wrote the original lyrics when he was 14 years old."
+    },
+    {
+      "q": "Which 1967 psychedelic rock band fronted by Grace Slick scored huge hits with 'Somebody to Love' and 'White Rabbit'?",
+      "choices": [
+        "The Grateful Dead",
+        "Jefferson Airplane",
+        "Big Brother and the Holding Company",
+        "The Doors"
+      ],
+      "answer": 1,
+      "hint": "'White Rabbit' drew its lyrics directly from Lewis Carroll's 'Alice in Wonderland'.",
+      "fact": "Jefferson Airplane was the first San Francisco psychedelic band to sign a major record deal."
+    },
+    {
+      "q": "Which 1967 folk-rock protest classic by Buffalo Springfield began 'There's something happening here'?",
+      "choices": [
+        "Ohio",
+        "Eight Miles High",
+        "Mr. Soul",
+        "For What It's Worth"
+      ],
+      "answer": 3,
+      "hint": "Stephen Stills wrote it after witnessing curfew clashes on the Sunset Strip in Los Angeles.",
+      "fact": "Buffalo Springfield also launched the careers of Neil Young and Richie Furay."
+    },
+    {
+      "q": "Which 1964 British Invasion band led by a drummer scored hits with 'Glad All Over' and 'Bits and Pieces'?",
+      "choices": [
+        "Freddie and the Dreamers",
+        "The Dave Clark Five",
+        "The Searchers",
+        "Gerry and the Pacemakers"
+      ],
+      "answer": 1,
+      "hint": "They appeared on 'The Ed Sullivan Show' 18 times - more than any other British band!",
+      "fact": "Their booming 'Tottenham Sound' featured prominent saxophone alongside pounding drums."
+    },
+    {
+      "q": "Which 1966 #1 hit by ? and the Mysterians featured a haunting, nonstop Vox organ riff?",
+      "choices": [
+        "Dirty Water",
+        "96 Tears",
+        "Pushin' Too Hard",
+        "Psychotic Reaction"
+      ],
+      "answer": 1,
+      "hint": "They were Mexican-American teenagers from Bay City and Saginaw, Michigan.",
+      "fact": "'96 Tears' is widely hailed as one of the very first punk-garage rock classics."
+    },
+    {
+      "q": "Which 1963 smash by Skeeter Davis asked 'Why does the sun go on shining?'",
+      "choices": [
+        "Blue Velvet",
+        "I Fall to Pieces",
+        "Crazy",
+        "The End of the World"
+      ],
+      "answer": 3,
+      "hint": "It crossed over into the Top 5 on the pop, country, adult contemporary, AND R&B charts!",
+      "fact": "Skeeter Davis recorded it in Nashville with legendary producer Chet Atkins."
+    },
+    {
+      "q": "Which Polish-American crooner scored four #1 hits in 1962-64 including 'Roses Are Red (My Love)' and 'Blue Velvet'?",
+      "choices": [
+        "Gene Pitney",
+        "Bobby Vee",
+        "Bobby Vinton",
+        "Johnny Tillotson"
+      ],
+      "answer": 2,
+      "hint": "He was known as 'The Polish Prince'.",
+      "fact": "Vinton discovered 'Roses Are Red' sitting in a reject pile at Epic Records and paid to record it himself."
+    },
+    {
+      "q": "Which singer was Burt Bacharach and Hal David's favorite muse, scoring 1960s classics like 'Walk On By' and 'I Say a Little Prayer'?",
+      "choices": [
+        "Brenda Lee",
+        "Aretha Franklin",
+        "Dusty Springfield",
+        "Dionne Warwick"
+      ],
+      "answer": 3,
+      "hint": "She was discovered singing gospel and session backing vocals in New York.",
+      "fact": "Dionne Warwick charted more than 50 Billboard Hot 100 hits across her storied career."
+    },
+    {
+      "q": "Which 1965 hit by Jr. Walker & the All Stars became Motown's ultimate saxophone party anthem?",
+      "choices": [
+        "Uptight",
+        "Heat Wave",
+        "What Does It Take (To Win Your Love)",
+        "Shotgun"
+      ],
+      "answer": 3,
+      "hint": "Shoot 'em 'fore they run now!",
+      "fact": "Jr. Walker wrote the song on the spot after seeing dancers doing a new dance called 'The Shotgun'."
+    },
+    {
+      "q": "Which 1962 smash by The Isley Brothers got covered by The Beatles a year later with John Lennon shredding his voice?",
+      "choices": [
+        "This Old Heart of Mine",
+        "It's Your Thing",
+        "Twist and Shout",
+        "Shout"
+      ],
+      "answer": 2,
+      "hint": "Shake it up, baby, now!",
+      "fact": "The Top Notes originally recorded 'Twist and Shout' in 1961 before The Isley Brothers turned it into a dance smash.",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which driving 1966 Motown smash marked Stevie Wonder's breakout transition from child prodigy to adult soul star?",
+      "choices": [
+        "Signed, Sealed, Delivered",
+        "For Once in My Life",
+        "I Was Made to Love Her",
+        "Uptight (Everything's Alright)"
+      ],
+      "answer": 3,
+      "hint": "It was Stevie's first major hit after his voice changed from 'Little Stevie' to a young man.",
+      "fact": "Stevie Wonder co-wrote the infectious horn riff with Henry Cosby and Sylvia Moy when he was just 15.",
+      "singer": "stevie-wonder",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1961 hit by Ray Charles featured Raelette Margie Hendrix scolding him to pack his bags?",
+      "choices": [
+        "Unchain My Heart",
+        "Hit the Road Jack",
+        "Busted",
+        "I Can't Stop Loving You"
+      ],
+      "answer": 1,
+      "hint": "And don't you come back no more, no more, no more, no more!",
+      "fact": "Percy Mayfield wrote 'Hit the Road Jack' and sang it a cappella to Ray Charles, who loved it instantly.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1962 Ray Charles album and #1 single ('I Can't Stop Loving You') stunned the industry by blending soul with country music?",
+      "choices": [
+        "Genius + Soul = Jazz",
+        "Ray Charles at Newport",
+        "What'd I Say",
+        "Modern Sounds in Country and Western Music"
+      ],
+      "answer": 3,
+      "hint": "ABC Records executives begged him not to make a country album - then it became his best-selling record ever!",
+      "fact": "'I Can't Stop Loving You' topped the Billboard Hot 100 for five straight weeks.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1964 smash by The Supremes was their very first #1 hit - written by Holland-Dozier-Holland after The Marvelettes turned it down?",
+      "choices": [
+        "Baby Love",
+        "Come See About Me",
+        "You Can't Hurry Love",
+        "Where Did Our Love Go"
+      ],
+      "answer": 3,
+      "hint": "The Supremes had released eight flop singles in a row and were nicknamed 'the no-hit Supremes' before this track!",
+      "fact": "It launched an astonishing streak of five consecutive #1 singles for The Supremes.",
+      "singer": "diana-ross",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1968 Aretha Franklin smash was written by Carole King and Gerry Goffin and celebrated feeling like a 'Natural Woman'?",
+      "choices": [
+        "I Never Loved a Man the Way I Love You",
+        "(You Make Me Feel Like) A Natural Woman",
+        "Think",
+        "Chain of Fools"
+      ],
+      "answer": 1,
+      "hint": "Atlantic producer Jerry Wexler pitched the title to Carole King while walking down a New York street.",
+      "fact": "Aretha also crushed the charts in 1967-68 with 'Chain of Fools' and 'Think'.",
+      "singer": "aretha-franklin",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1965 James Brown funk anthem was actually titled 'I Got You', though everyone remembers its joyful yell?",
+      "choices": [
+        "Cold Sweat",
+        "Say It Loud - I'm Black and I'm Proud",
+        "I Got You (I Feel Good)",
+        "It's a Man's Man's Man's World"
+      ],
+      "answer": 2,
+      "hint": "Whoa! I feel good, I knew that I would now!",
+      "fact": "Maceo Parker played the crisp saxophone break on 'I Got You (I Feel Good)'.",
+      "singer": "james-brown",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1965 #1 hit by The Rolling Stones opened with Keith Richards's Maestro fuzz-tone guitar riff?",
+      "choices": [
+        "Paint It Black",
+        "(I Can't Get No) Satisfaction",
+        "Get Off of My Cloud",
+        "Ruby Tuesday"
+      ],
+      "answer": 1,
+      "hint": "Keith originally thought the fuzz guitar was just a placeholder for a horn section!",
+      "fact": "It became the Rolling Stones' very first #1 single in the United States.",
+      "singer": "rolling-stones",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1966 #1 hit by The Rolling Stones featured Brian Jones playing an Indian sitar?",
+      "choices": [
+        "19th Nervous Breakdown",
+        "Paint It Black",
+        "Mother's Little Helper",
+        "Honky Tonk Women"
+      ],
+      "answer": 1,
+      "hint": "I see a red door and I want it painted...",
+      "fact": "Brian Jones also played marimba on 'Under My Thumb' and dulcimer on 'Lady Jane'.",
+      "singer": "rolling-stones",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1964 Beatles smash was their very first #1 hit in the United States?",
+      "choices": [
+        "A Hard Day's Night",
+        "She Loves You",
+        "I Want to Hold Your Hand",
+        "Help!"
+      ],
+      "answer": 2,
+      "hint": "Oh yeah, I'll tell you somethin', I think you'll understand...",
+      "fact": "In April 1964, The Beatles held all five top spots on the Billboard Hot 100 simultaneously!",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1965 Beatles acoustic ballad, sung solo by Paul McCartney with a string quartet, became one of the most covered songs in history?",
+      "choices": [
+        "In My Life",
+        "Yesterday",
+        "Eleanor Rigby",
+        "Michelle"
+      ],
+      "answer": 1,
+      "hint": "Paul woke up with the melody in his head and originally used the working title 'Scrambled Eggs'!",
+      "fact": "Over 2,000 artists have recorded cover versions of 'Yesterday'.",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1966 Beach Boys #1 masterpiece featured a futuristic instrument called an electro-theremin?",
+      "choices": [
+        "Wouldn't It Be Nice",
+        "Sloop John B",
+        "God Only Knows",
+        "Good Vibrations"
+      ],
+      "answer": 3,
+      "hint": "Brian Wilson called it a 'pocket symphony' and spent $50,000 recording it.",
+      "fact": "It was the most expensive single ever recorded at the time - and immediately shot to #1.",
+      "singer": "beach-boys",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1964 Beach Boys hit was their very first #1 single on the Billboard Hot 100?",
+      "choices": [
+        "I Get Around",
+        "Surfin' U.S.A.",
+        "Fun, Fun, Fun",
+        "Help Me, Rhonda"
+      ],
+      "answer": 0,
+      "hint": "Round, round, get around...",
+      "fact": "Its B-side was the gorgeous falsetto ballad 'Don't Worry Baby'.",
+      "singer": "beach-boys",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1968 hit by Marvin Gaye and Tammi Terrell became one of Motown's greatest duets?",
+      "choices": [
+        "Ain't Nothing Like the Real Thing",
+        "Pride and Joy",
+        "Stubborn Kind of Fellow",
+        "How Sweet It Is"
+      ],
+      "answer": 0,
+      "hint": "Ashford & Simpson wrote it for them right after 'Ain't No Mountain High Enough'.",
+      "fact": "Marvin Gaye and Tammi Terrell's chemistry created four straight Top 10 Motown duets.",
+      "singer": "marvin-gaye",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1968 hit by Gary Puckett & The Union Gap featured the band dressed in Civil War uniforms?",
+      "choices": [
+        "Lady Willpower",
+        "Woman, Woman",
+        "Young Girl",
+        "Over You"
+      ],
+      "answer": 2,
+      "hint": "Get out of my mind!",
+      "fact": "Jerry Fuller wrote and produced all of Gary Puckett & The Union Gap's big 1968 hits."
+    },
+    {
+      "q": "Which 1965 #1 hit by Gary Lewis & the Playboys was fronted by the son of comedy legend Jerry Lewis?",
+      "choices": [
+        "This Diamond Ring",
+        "Everybody Loves a Clown",
+        "Save Your Heart for Me",
+        "Count Me In"
+      ],
+      "answer": 0,
+      "hint": "Al Kooper co-wrote it and Wrecking Crew musicians played the studio backing track.",
+      "fact": "Gary Lewis scored seven consecutive Top 10 hits in 1965-66 before being drafted into the U.S. Army."
+    },
+    {
+      "q": "Which 1966 smash by The Association spent three weeks at #1 with lush six-part vocal harmonies?",
+      "choices": [
+        "Windy",
+        "Never My Love",
+        "Along Comes Mary",
+        "Cherish"
+      ],
+      "answer": 3,
+      "hint": "They followed it up in 1967 with another #1 classic, 'Windy'.",
+      "fact": "The Association opened the historic 1967 Monterey Pop Festival."
+    },
+    {
+      "q": "Which 1969 smash by The Zombies didn't become a hit in America until after the band had already broken up?",
+      "choices": [
+        "Bus Stop",
+        "Tell Her No",
+        "Time of the Season",
+        "She's Not There"
+      ],
+      "answer": 2,
+      "hint": "What's your name? Who's your daddy?",
+      "fact": "Al Kooper spotted their overlooked album 'Odessey and Oracle' in London and pushed Columbia Records to release it in the U.S."
+    },
+    {
+      "q": "Which 1964 hit by Jay & the Americans showcased Jay Black's soaring operatic tenor?",
+      "choices": [
+        "She Cried",
+        "This Magic Moment",
+        "Cara Mia",
+        "Come a Little Bit Closer"
+      ],
+      "answer": 3,
+      "hint": "In a little cafe just the other side of the border...",
+      "fact": "They were one of the very few American pop groups to thrive straight through the peak of the British Invasion."
+    },
+    {
+      "q": "Which 1967 guitar legend stunned American audiences at the Monterey Pop Festival with 'Purple Haze' and 'Foxy Lady'?",
+      "choices": [
+        "Carlos Santana",
+        "Eric Clapton",
+        "Jeff Beck",
+        "Jimi Hendrix"
+      ],
+      "answer": 3,
+      "hint": "He played a right-handed Fender Stratocaster flipped upside down for left-handed playing.",
+      "fact": "Paul McCartney personally urged the Monterey Pop organizers to book Jimi Hendrix."
+    },
+    {
+      "q": "Which 1967 power trio featuring Eric Clapton, Jack Bruce, and Ginger Baker recorded 'Sunshine of Your Love'?",
+      "choices": [
+        "The Yardbirds",
+        "Blind Faith",
+        "Cream",
+        "The Jimi Hendrix Experience"
+      ],
+      "answer": 2,
+      "hint": "Jack Bruce came up with the famous bass riff right after attending a Jimi Hendrix concert in London.",
+      "fact": "Cream's 1968 double album 'Wheels of Fire' became the first platinum-selling double album in history."
+    },
+    {
+      "q": "Which 1968 hit by Tommy James & the Shondells featured a dreamy tremolo-effect vocal and spent two weeks at #1?",
+      "choices": [
+        "Crimson and Clover",
+        "Mony Mony",
+        "Crystal Blue Persuasion",
+        "I Think We're Alone Now"
+      ],
+      "answer": 0,
+      "hint": "Over and over!",
+      "fact": "Tommy James played nearly all the instruments on the demo and ran his vocal through an Ampeg guitar amp's tremolo."
+    },
+    {
+      "q": "Which 1966 smash by The Hollies was written by Graham Gouldman and opened with a jangly acoustic guitar under an umbrella?",
+      "choices": [
+        "Long Cool Woman",
+        "Bus Stop",
+        "Carrie Anne",
+        "He Ain't Heavy, He's My Brother"
+      ],
+      "answer": 1,
+      "hint": "Wet day, she's there, I say, please share my umbrella!",
+      "fact": "Graham Nash sang the soaring high harmonies in The Hollies before forming Crosby, Stills & Nash."
+    },
+    {
+      "q": "Which rocking 1964 Top 5 hit by Johnny Rivers was recorded live onstage at Hollywood's Whisky a Go Go?",
+      "choices": [
+        "Secret Agent Man",
+        "Poor Side of Town",
+        "Mountain of Love",
+        "Memphis"
+      ],
+      "answer": 3,
+      "hint": "It was a rocking cover of Chuck Berry's 'Memphis, Tennessee'.",
+      "fact": "Johnny Rivers's residency practically invented the Sunset Strip go-go club craze."
+    },
+    {
+      "q": "Which 1969 #1 smash by The 5th Dimension combined two songs from the hit Broadway rock musical 'Hair'?",
+      "choices": [
+        "Stoned Soul Picnic",
+        "Aquarius/Let the Sunshine In",
+        "Up, Up and Away",
+        "Wedding Bell Blues"
+      ],
+      "answer": 1,
+      "hint": "This is the dawning of the Age of...",
+      "fact": "The medley won the Grammy Award for Record of the Year in 1970."
+    }
+  ],
+  "60s-hard": [
+    {
+      "q": "What nickname was given to the elite Los Angeles session musicians (Hal Blaine, Carol Kaye, Tommy Tedesco) who played on countless 1960s hits?",
+      "choices": [
+        "The Nashville A-Team",
+        "The Swampers",
+        "The Funk Brothers",
+        "The Wrecking Crew"
+      ],
+      "answer": 3,
+      "hint": "They backed The Beach Boys, The Monkees, Phil Spector's girl groups, and Simon & Garfunkel.",
+      "fact": "Drummer Hal Blaine alone played on an incredible 40 Billboard #1 singles."
+    },
+    {
+      "q": "What was the name of Motown's uncredited Detroit house band led by bassist James Jamerson and drummer Benny Benjamin?",
+      "choices": [
+        "The Wrecking Crew",
+        "The M.G.'s",
+        "The Funk Brothers",
+        "The Dap-Kings"
+      ],
+      "answer": 2,
+      "hint": "They recorded in the basement 'Snake Pit' at Hitsville U.S.A. on West Grand Boulevard.",
+      "fact": "The Funk Brothers played on more #1 hits than The Beatles, Elvis, The Rolling Stones, and The Beach Boys combined!",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which legendary Motown songwriting and production trio wrote 'Baby Love', 'Reach Out I'll Be There', and 'Heat Wave'?",
+      "choices": [
+        "Mann and Weil",
+        "Leiber and Stoller",
+        "Goffin and King",
+        "Holland-Dozier-Holland"
+      ],
+      "answer": 3,
+      "hint": "Brothers Brian and Eddie teamed up with Lamont.",
+      "fact": "Holland-Dozier-Holland wrote 25 Billboard Top 10 hits for Motown between 1963 and 1967 alone."
+    },
+    {
+      "q": "Which Alabama studio rhythm section ('The Swampers') backed Aretha Franklin's 'I Never Loved a Man' and Wilson Pickett's 'Mustang Sally'?",
+      "choices": [
+        "Muscle Shoals Rhythm Section",
+        "The Funk Brothers",
+        "Booker T. & the M.G.'s",
+        "The Memphis Boys"
+      ],
+      "answer": 0,
+      "hint": "Lynyrd Skynyrd later shouted them out by name in 'Sweet Home Alabama'!",
+      "fact": "Aretha Franklin's January 1967 Muscle Shoals session finally unlocked her true Queen of Soul sound.",
+      "singer": "aretha-franklin",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Who was the groundbreaking female bass guitarist in L.A.'s Wrecking Crew who played on 'Good Vibrations', 'Wichita Lineman', and 'The Beat Goes On'?",
+      "choices": [
+        "Carol Kaye",
+        "Carole King",
+        "Wanda Jackson",
+        "Mary Kaye"
+      ],
+      "answer": 0,
+      "hint": "She switched from jazz guitar to Fender Precision bass using a flatpick and played on over 10,000 sessions.",
+      "fact": "Carol Kaye also played the iconic bassline on the 'Mission: Impossible' TV theme."
+    },
+    {
+      "q": "Which Stax Records guitarist co-wrote '(Sittin' On) The Dock of the Bay' with Otis Redding and played lead on 'Soul Man'?",
+      "choices": [
+        "Reggie Young",
+        "Steve Cropper",
+        "Donald 'Duck' Dunn",
+        "Duane Allman"
+      ],
+      "answer": 1,
+      "hint": "Sam & Dave literally yelled 'Play it, Steve!' right before his guitar break in 'Soul Man'.",
+      "fact": "Cropper finished mixing 'Dock of the Bay' with seagull and ocean sound effects right after Otis's plane crash.",
+      "singer": "otis-redding",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which famous 1966 Beach Boys album did Paul McCartney credit as the direct inspiration for The Beatles' 'Sgt. Pepper'?",
+      "choices": [
+        "Smile",
+        "Pet Sounds",
+        "Summer Days (And Summer Nights!!)",
+        "Today!"
+      ],
+      "answer": 1,
+      "hint": "It featured 'Wouldn't It Be Nice', 'God Only Knows', and 'Sloop John B'.",
+      "fact": "Brian Wilson recorded almost all the backing tracks with the Wrecking Crew while the other Beach Boys were touring Japan.",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "On which 1965 Beatles track from 'Rubber Soul' did George Harrison first introduce the Indian sitar to Western pop music?",
+      "choices": [
+        "Within You Without You",
+        "Norwegian Wood (This Bird Has Flown)",
+        "Tomorrow Never Knows",
+        "Love You To"
+      ],
+      "answer": 1,
+      "hint": "He had recently picked up a cheap sitar on Oxford Street in London after hearing Indian musicians on the 'Help!' set.",
+      "fact": "It sparked a massive 'raga rock' wave across 1966 hits by the Rolling Stones, Yardbirds, and Byrds.",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Who produced nearly all of The Beatles' 1960s recordings at EMI's Abbey Road Studios and was nicknamed 'The Fifth Beatle'?",
+      "choices": [
+        "Glyn Johns",
+        "George Martin",
+        "Phil Spector",
+        "Brian Epstein"
+      ],
+      "answer": 1,
+      "hint": "He originally signed them to Parlophone Records after Decca famously turned them down.",
+      "fact": "George Martin scored the iconic string arrangements on 'Yesterday', 'Eleanor Rigby', and 'A Day in the Life'.",
+      "singer": "the-beatles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which famous Manhattan office building at 1619 Broadway housed songwriting teams like Goffin-King, Sedaka-Greenfield, and Leiber-Stoller?",
+      "choices": [
+        "Hitsville East",
+        "Sun Tower",
+        "The Brill Building",
+        "Tin Pan Alley Hall"
+      ],
+      "answer": 2,
+      "hint": "Teams worked side-by-side in tiny cubicles equipped with upright pianos and cranked out hits daily.",
+      "fact": "Along with 1650 Broadway across the street, it served as the hit factory of early 1960s pop."
+    },
+    {
+      "q": "Which songwriting duo wrote 'Be My Baby', 'Da Doo Ron Ron', 'Chapel of Love', and 'Leader of the Pack'?",
+      "choices": [
+        "Doc Pomus and Mort Shuman",
+        "Barry Mann and Cynthia Weil",
+        "Jeff Barry and Ellie Greenwich",
+        "Gerry Goffin and Carole King"
+      ],
+      "answer": 2,
+      "hint": "They were married at the time and worked closely with producer Phil Spector and Shadow Morton.",
+      "fact": "Ellie Greenwich also sang the soaring backing vocals on many of their girl-group records."
+    },
+    {
+      "q": "Which songwriting couple wrote 'You've Lost That Lovin' Feelin'', 'On Broadway', and 'We Gotta Get Out of This Place'?",
+      "choices": [
+        "Barry Mann and Cynthia Weil",
+        "Jeff Barry and Ellie Greenwich",
+        "Nick Ashford and Valerie Simpson",
+        "Gerry Goffin and Carole King"
+      ],
+      "answer": 0,
+      "hint": "Barry Mann also had his own 1961 novelty hit, 'Who Put the Bomp'.",
+      "fact": "They were inducted into the Rock and Roll Hall of Fame in 2010."
+    },
+    {
+      "q": "Which studio singer actually sang the famous lead vocals on The Crystals' 1962 #1 hit 'He's a Rebel' instead of The Crystals?",
+      "choices": [
+        "Darlene Love",
+        "Shirley Alston",
+        "Ronnie Spector",
+        "Martha Reeves"
+      ],
+      "answer": 0,
+      "hint": "Phil Spector rushed her and The Blossoms into Gold Star Studios in L.A. to beat Vikki Carr's version to radio!",
+      "fact": "Darlene Love also sang lead on Phil Spector's holiday masterpiece 'Christmas (Baby Please Come Home)'."
+    },
+    {
+      "q": "Which 1964 Smokey Robinson-written smash featuring Eddie Kendricks on falsetto became The Temptations' first Top 20 hit?",
+      "choices": [
+        "Get Ready",
+        "Ain't Too Proud to Beg",
+        "My Girl",
+        "The Way You Do the Things You Do"
+      ],
+      "answer": 3,
+      "hint": "Eddie Kendricks sang the silky falsetto lead vocal before David Ruffin took lead on 'My Girl'.",
+      "fact": "Smokey Robinson wrote the clever similes ('bright as the sun, sweet as a honeybee') while riding on a tour bus."
+    },
+    {
+      "q": "Which 1967 #1 hit by The Doors actually had a studio session bassist playing Fender bass instead of Ray Manzarek's keyboard bass?",
+      "choices": [
+        "Hello, I Love You",
+        "Light My Fire (with Larry Knechtel)",
+        "Break On Through",
+        "Touch Me"
+      ],
+      "answer": 1,
+      "hint": "Wrecking Crew veteran Larry Knechtel doubled Ray Manzarek's left-hand basslines on The Doors' debut album.",
+      "fact": "Knechtel also played the soaring piano part on Simon & Garfunkel's 'Bridge Over Troubled Water'!"
+    },
+    {
+      "q": "Which 1966 hit by The Mamas & the Papas featured Wrecking Crew guitarist P.F. Sloan playing the iconic 12-string acoustic intro?",
+      "choices": [
+        "California Dreamin'",
+        "Dedicated to the One I Love",
+        "Monday, Monday",
+        "Creeque Alley"
+      ],
+      "answer": 0,
+      "hint": "P.F. Sloan also wrote Barry McGuire's 1965 #1 protest smash 'Eve of Destruction'!",
+      "fact": "Barry McGuire actually recorded the first version of 'California Dreamin'' before The Mamas & the Papas reused the backing track."
+    },
+    {
+      "q": "Which 1967 song by The Monkees was originally written by John Stewart of The Kingston Trio and topped the charts for four weeks?",
+      "choices": [
+        "I'm a Believer",
+        "Daydream Believer",
+        "Steppin' Stone",
+        "Last Train to Clarksville"
+      ],
+      "answer": 1,
+      "hint": "Cheer up, sleepy Jean...",
+      "fact": "Davy Jones originally thought the song was too lightweight before Chip Douglas added the classic piano and brass."
+    },
+    {
+      "q": "Which 1963 #1 hit by Japanese crooner Kyu Sakamoto became the only Japanese-language single ever to top the Billboard Hot 100?",
+      "choices": [
+        "La Bamba",
+        "Dominique",
+        "Volare",
+        "Sukiyaki"
+      ],
+      "answer": 3,
+      "hint": "Its real Japanese title ('Ue o Muite Aruko') means 'I Look Up As I Walk', not the beef hot-pot dish!",
+      "fact": "A British record exec renamed it 'Sukiyaki' simply because it was a Japanese word Western listeners already knew."
+    },
+    {
+      "q": "Which 1963 #1 hit by Belgian nun Sister Luc-Gabrielle ('The Singing Nun') spent four weeks atop the Billboard Hot 100?",
+      "choices": [
+        "Dominique",
+        "Alley Cat",
+        "Telstar",
+        "Sukiyaki"
+      ],
+      "answer": 0,
+      "hint": "It was sung entirely in French and knocked Dale & Grace out of #1 just before Beatlemania hit.",
+      "fact": "The album even outsold Elvis Presley during the 1963 holiday season.",
+      "singer": "elvis-presley",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1962 space-age instrumental by British group The Tornados became the first UK rock single ever to hit #1 in the United States?",
+      "choices": [
+        "Pipeline",
+        "Wipe Out",
+        "Apache",
+        "Telstar"
+      ],
+      "answer": 3,
+      "hint": "Eccentric producer Joe Meek named it after the brand-new AT&T communications satellite.",
+      "fact": "Joe Meek recorded 'Telstar' inside a tiny rented apartment above a leather-goods shop in London!"
+    },
+    {
+      "q": "Which legendary Motown bass player played almost entirely using just his right index finger ('The Hook')?",
+      "choices": [
+        "James Jamerson",
+        "Donald 'Duck' Dunn",
+        "Chuck Rainey",
+        "Bob Babbitt"
+      ],
+      "answer": 0,
+      "hint": "His melodic basslines drove 'My Girl', 'I Heard It Through the Grapevine', and 'Bernadette'.",
+      "fact": "Jamerson played a battered 1962 Fender Precision Bass he nicknamed 'The Funk Machine' and rarely changed its flatwound strings."
+    },
+    {
+      "q": "Which 1966 #1 hit by Percy Sledge was actually cut at Norala Sound Studio in Sheffield, Alabama with producer Quin Ivy?",
+      "choices": [
+        "Take Time to Know Her",
+        "It Tears Me Up",
+        "When a Man Loves a Woman",
+        "Warm and Tender Love"
+      ],
+      "answer": 2,
+      "hint": "The slightly out-of-tune horn section was actually recorded on a second take after Atlantic asked for a cleaner mix - and they shipped the wrong tape by accident!",
+      "fact": "Legend says Jerry Wexler loved the raw original tape so much he released it anyway, creating a #1 classic."
+    },
+    {
+      "q": "Which 1966 smash by James Brown was actually co-written by his former girlfriend Betty Jean Newsome?",
+      "choices": [
+        "Mother Popcorn",
+        "Papa's Got a Brand New Bag",
+        "Cold Sweat",
+        "It's a Man's Man's Man's World"
+      ],
+      "answer": 3,
+      "hint": "But it wouldn't be nothing, nothing, without a woman or a girl!",
+      "fact": "The lush string arrangement was conducted by Sammy Lowe at Talentmasters Studios in New York.",
+      "singer": "james-brown",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1967 James Brown single featuring Clyde Stubblefield on drums is widely hailed as the very first true funk record?",
+      "choices": [
+        "Cold Sweat",
+        "Please, Please, Please",
+        "I Got You (I Feel Good)",
+        "Out of Sight"
+      ],
+      "answer": 0,
+      "hint": "It stayed on a single chord for long stretches and gave drummer Clyde Stubblefield a pioneering drum break.",
+      "fact": "James Brown had saxophonist Maceo Parker and bandleader Pee Wee Ellis build the entire groove around the 'one' beat.",
+      "singer": "james-brown",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1965 hit by The Yardbirds featured Jeff Beck's pioneering fuzz-guitar riff and Gregorian-chant-style intro?",
+      "choices": [
+        "Heart Full of Soul",
+        "For Your Love",
+        "Shapes of Things",
+        "Over Under Sideways Down"
+      ],
+      "answer": 0,
+      "hint": "Graham Gouldman wrote it - and the band tried recording it with a real sitar player first before Jeff Beck imitated the sitar on electric guitar!",
+      "fact": "The Yardbirds remarkably launched all three of Britain's top 1960s guitar heroes: Eric Clapton, Jeff Beck, and Jimmy Page."
+    },
+    {
+      "q": "Which 1966 song by The Kinks was Ray Davies's witty satire of British aristocrats watching their fortunes fade?",
+      "choices": [
+        "All Day and All of the Night",
+        "Sunny Afternoon",
+        "Dedicated Follower of Fashion",
+        "Waterloo Sunset"
+      ],
+      "answer": 1,
+      "hint": "The taxman's taken all my dough, and left me in my stately home...",
+      "fact": "'Sunny Afternoon' knocked The Beatles' 'Paperback Writer' off #1 in the UK.",
+      "singer": "the-beatles",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1965 #1 hit by The Byrds was recorded with session musicians (Wrecking Crew) on every instrument except Roger McGuinn's 12-string guitar?",
+      "choices": [
+        "Mr. Tambourine Man",
+        "Eight Miles High",
+        "Turn! Turn! Turn!",
+        "All I Really Want to Do"
+      ],
+      "answer": 0,
+      "hint": "Producer Terry Melcher wasn't yet convinced the rest of the band was tight enough for the studio.",
+      "fact": "By the time they cut the rest of the album, the full band - including David Crosby and Gene Clark - played on every track."
+    },
+    {
+      "q": "Which 1966 hit by Bobby Hebb became a pop and jazz standard written just 48 hours after his brother was killed and JFK was assassinated?",
+      "choices": [
+        "Spooky",
+        "Sunny",
+        "Groovin'",
+        "Cherish"
+      ],
+      "answer": 1,
+      "hint": "Yesterday my life was filled with rain - you smiled at me and really eased the pain.",
+      "fact": "Bobby Hebb originally played spoons and guitar with Roy Acuff on the Grand Ole Opry as a kid!"
+    },
+    {
+      "q": "Which 1965 soul classic by Fontella Bass was recorded at Chess Records with a young Maurice White (future Earth, Wind & Fire founder) on drums?",
+      "choices": [
+        "Tell Mama",
+        "Band of Gold",
+        "Respect",
+        "Rescue Me"
+      ],
+      "answer": 3,
+      "hint": "Take me in your arms! She famously forgot a line in the studio and ad-libbed 'Ummm-hmmm!'",
+      "fact": "That improvised 'Ummm-hmmm!' stayed on the master take and helped propel 'Rescue Me' to #4 pop and #1 R&B."
+    },
+    {
+      "q": "Which 1968 hit by Otis Redding was actually only his FIRST and ONLY Billboard Hot 100 Top 10 single?",
+      "choices": [
+        "Try a Little Tenderness",
+        "(Sittin' On) The Dock of the Bay",
+        "Respect",
+        "I've Been Loving You Too Long"
+      ],
+      "answer": 1,
+      "hint": "Before that #1 posthumous smash, his highest-charting pop single had peaked at #21!",
+      "fact": "Otis Redding recorded the vocals just three days before his plane went down in Lake Monona, Wisconsin.",
+      "singer": "otis-redding",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1964 hit by The Shangri-Las was produced by George 'Shadow' Morton, who bluffed his way into Red Bird Records claiming he was a hit songwriter?",
+      "choices": [
+        "Chapel of Love",
+        "Remember (Walking in the Sand)",
+        "Be My Baby",
+        "Da Doo Ron Ron"
+      ],
+      "answer": 1,
+      "hint": "A young Billy Joel reportedly played piano on one of the early demos in Long Island!",
+      "fact": "Its eerie seagull cries and crashing waves launched Morton's career and led straight to 'Leader of the Pack'."
+    },
+    {
+      "q": "Which 1968 Aretha Franklin #1 R&B smash featured guitarist Joe South playing the iconic tremolo intro riff?",
+      "choices": [
+        "Baby I Love You",
+        "Chain of Fools",
+        "Respect",
+        "Think"
+      ],
+      "answer": 1,
+      "hint": "Don Covay wrote it thinking of Otis Redding before Jerry Wexler gave it to Aretha.",
+      "fact": "Joe South went on to win the Grammy for Song of the Year with his own 1969 hit 'Games People Play'.",
+      "singer": "aretha-franklin",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1966 R&B #1 hit by Ray Charles was co-written by future Motown songwriting stars Nick Ashford and Valerie Simpson?",
+      "choices": [
+        "Let's Go Get Stoned",
+        "Crying Time",
+        "Together Again",
+        "Busted"
+      ],
+      "answer": 0,
+      "hint": "Nick Ashford, Valerie Simpson, and Jo Armstead wrote it before joining Motown!",
+      "fact": "It gave Ashford & Simpson their very first major songwriting hit.",
+      "singer": "ray-charles",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1967 hit by The Young Rascals almost wasn't released by Atlantic Records because it had NO drums - only congas and a tambourine?",
+      "choices": [
+        "A Beautiful Morning",
+        "People Got to Be Free",
+        "How Can I Be Sure",
+        "Groovin'"
+      ],
+      "answer": 3,
+      "hint": "DJ Murray the K loved it on the air and forced Atlantic to rush it out as a single.",
+      "fact": "Felix Cavaliere wrote 'Groovin'' about wanting to spend Sunday afternoons with his girlfriend."
+    },
+    {
+      "q": "Which 1967 hit by The Buckinghams from Chicago was produced by James William Guercio, who soon launched the band Chicago?",
+      "choices": [
+        "Don't You Care",
+        "Mercy, Mercy, Mercy",
+        "Susan",
+        "Kind of a Drag"
+      ],
+      "answer": 3,
+      "hint": "When your baby don't love you...",
+      "fact": "'Kind of a Drag' shot all the way to #1 in February 1967."
+    },
+    {
+      "q": "Which New York band actually recorded the very first version of Chip Taylor's 'Wild Thing' in 1965 before The Troggs made it #1?",
+      "choices": [
+        "The Seeds",
+        "The Standells",
+        "The Kingsmen",
+        "The Wild Ones"
+      ],
+      "answer": 3,
+      "hint": "Songwriter Chip Taylor (actor Jon Voight's brother!) wrote it in just a few minutes for a New York house band.",
+      "fact": "Chip Taylor also wrote the 1968 classic 'Angel of the Morning'."
+    },
+    {
+      "q": "Which 1964 hit by The Animals was actually arranged by keyboardist Alan Price, who took sole arrangement royalties - causing tension that broke up the original lineup?",
+      "choices": [
+        "The House of the Rising Sun",
+        "Don't Let Me Be Misunderstood",
+        "It's My Life",
+        "We Gotta Get Out of This Place"
+      ],
+      "answer": 0,
+      "hint": "There simply wasn't enough room on the 45 RPM label for all five band names, so they put Alan Price's first alphabetically!",
+      "fact": "The Animals recorded it while touring England with Chuck Berry.",
+      "singer": "chuck-berry",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1964 smash by Roy Orbison was co-written with Bill Dees in just 40 minutes after Roy's wife Claudette asked for shopping money?",
+      "choices": [
+        "Running Scared",
+        "Oh, Pretty Woman",
+        "In Dreams",
+        "It's Over"
+      ],
+      "answer": 1,
+      "hint": "Bill Dees joked 'A pretty woman never needs any money!' and Roy immediately started singing the hook.",
+      "fact": "It spent three weeks at #1 and sold over seven million copies worldwide.",
+      "singer": "roy-orbison",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which futuristic 1969 #1 smash by Zager and Evans jumped across thousands of years of human history?",
+      "choices": [
+        "Aquarius",
+        "In the Year 2525",
+        "Space Oddity",
+        "25 or 6 to 4"
+      ],
+      "answer": 1,
+      "hint": "If man is still alive, if woman can survive...",
+      "fact": "Zager and Evans remain the only duo in chart history to hit #1 and never chart another single again anywhere."
+    },
+    {
+      "q": "Which 1966 hit by The Four Tops was originally titled 'Reach Out' and featured Levi Stubbs singing at the absolute top of his vocal range?",
+      "choices": [
+        "Bernadette",
+        "It's the Same Old Song",
+        "Standing in the Shadows of Love",
+        "Reach Out I'll Be There"
+      ],
+      "answer": 3,
+      "hint": "Brian Holland deliberately pitched the key slightly too high so Levi's voice would sound urgent and pleading.",
+      "fact": "A flute and Arabic-style oboe gave the intro its unmistakable hypnotic texture."
+    },
+    {
+      "q": "Which 1964 hit by The Dixie Cups was originally recorded by The Ronettes and The Crystals before producer Jeff Barry gave it to three girls from New Orleans?",
+      "choices": [
+        "Chapel of Love",
+        "People Say",
+        "Iko Iko",
+        "Leader of the Pack"
+      ],
+      "answer": 0,
+      "hint": "Going to the chapel and we're gonna get married!",
+      "fact": "The Dixie Cups also had a Top 20 hit in 1965 with the New Orleans chant 'Iko Iko'."
+    },
+    {
+      "q": "Which 1967 hit by The Grass Roots was written by P.F. Sloan and Steve Barri and reached #8 - featuring future 'The Office' star Creed Bratton on guitar?",
+      "choices": [
+        "Midnight Confessions",
+        "Sooner or Later",
+        "Temptation Eyes",
+        "Let's Live for Today"
+      ],
+      "answer": 3,
+      "hint": "Sha-la-la-la-la-la, live for today!",
+      "fact": "Yes, the real Creed Bratton played lead guitar for The Grass Roots from 1967 to 1969!"
+    },
+    {
+      "q": "Which 1965 #1 garage-rock smash by The McCoys featured 17-year-old Rick Derringer on guitar and vocals?",
+      "choices": [
+        "Louie Louie",
+        "Wooly Bully",
+        "Hang On Sloopy",
+        "Wild Thing"
+      ],
+      "answer": 2,
+      "hint": "It later became the official rock song of the state of Ohio!",
+      "fact": "The Vibrations had actually cut the first version in 1964 under the title 'My Girl Sloopy'."
+    },
+    {
+      "q": "Which 1967 smash by Bobbie Gentry told a haunting Southern Gothic mystery set on the Tallahatchie Bridge?",
+      "choices": [
+        "Harper Valley PTA",
+        "Ode to Billie Joe",
+        "Gentle on My Mind",
+        "Fancy"
+      ],
+      "answer": 1,
+      "hint": "Listeners have debated for nearly 60 years what Billie Joe McAllister threw off the bridge.",
+      "fact": "Bobbie Gentry wrote, sang, and played acoustic guitar on the track, knocking The Beatles out of #1.",
+      "singer": "the-beatles",
+      "singerTiming": "reveal"
+    },
+    {
+      "q": "Which 1966 garage-rock anthem by The Standells famously declared 'I love that dirty water' about Boston?",
+      "choices": [
+        "Pushin' Too Hard",
+        "Dirty Water",
+        "Talk Talk",
+        "Gloria"
+      ],
+      "answer": 1,
+      "hint": "Boston, you're my home - even though The Standells were actually from Los Angeles!",
+      "fact": "Songwriter Ed Cobb wrote it after getting mugged on a bridge overlooking Boston's Charles River."
+    },
+    {
+      "q": "Which 1968 #1 smash by Marvin Gaye was actually the THIRD version of the song recorded at Motown (after Smokey Robinson and Gladys Knight)?",
+      "choices": [
+        "I Heard It Through the Grapevine",
+        "What's Going On",
+        "Ain't That Peculiar",
+        "Too Busy Thinking About My Baby"
+      ],
+      "answer": 0,
+      "hint": "Berry Gordy actually shelved Marvin Gaye's recording for over a year before DJs demanded it as a single!",
+      "fact": "Producer Norman Whitfield had to fight Berry Gordy repeatedly to get Marvin's version released.",
+      "singer": "marvin-gaye",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1967 Motown classic by Stevie Wonder featured him playing a soaring harmonica solo and a blazing clavinet?",
+      "choices": [
+        "My Cherie Amour",
+        "For Once in My Life",
+        "I Was Made to Love Her",
+        "Shoo-Be-Doo-Be-Doo-Da-Day"
+      ],
+      "answer": 2,
+      "hint": "He co-wrote it with his mother Lula Mae Hardaway, Henry Cosby, and Sylvia Moy.",
+      "fact": "James Jamerson played one of his most famously intricate basslines on 'I Was Made to Love Her'.",
+      "singer": "stevie-wonder",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1964 #1 hit by The Supremes was written by Holland-Dozier-Holland in a single afternoon as a direct follow-up to 'Where Did Our Love Go'?",
+      "choices": [
+        "Stop! In the Name of Love",
+        "Back in My Arms Again",
+        "You Keep Me Hangin' On",
+        "Baby Love"
+      ],
+      "answer": 3,
+      "hint": "Ooh, baby love, my baby love...",
+      "fact": "'Baby Love' also became the first Motown single ever to reach #1 in the United Kingdom.",
+      "singer": "diana-ross",
+      "singerTiming": "immediate"
+    },
+    {
+      "q": "Which 1967 smash by Procol Harum had its surreal lyrics written by poet Keith Reid while Gary Brooker composed the organ melody?",
+      "choices": [
+        "Homburg",
+        "A Whiter Shade of Pale",
+        "Salty Dog",
+        "Conquistador"
+      ],
+      "answer": 1,
+      "hint": "Organist Matthew Fisher based the iconic Baroque melody loosely on Bach's 'Air on the G String'.",
+      "fact": "Keith Reid overheard someone at a party say 'You've turned a whiter shade of pale' and built the song around it."
+    },
+    {
+      "q": "Which 1969 #1 smash by Sly & the Family Stone celebrated unity with 'I am everyday people'?",
+      "choices": [
+        "Everyday People",
+        "Stand!",
+        "Dance to the Music",
+        "Thank You (Falettinme Be Mice Elf Agin)"
+      ],
+      "answer": 0,
+      "hint": "Different strokes for different folks!",
+      "fact": "Sly & the Family Stone were the first major American rock/funk band with a fully integrated, co-ed lineup."
+    }
+  ],
+  "60s-70s-nfl": [
     {
       "q": "Which legendary head coach led the Green Bay Packers to five NFL Championships and the first two Super Bowls?",
       "choices": [
@@ -2036,18 +3960,6 @@ window.TRIVIA_BANK = {
       "fact": "The AFL pioneered putting player names on jerseys and showing the game clock on TV broadcasts."
     },
     {
-      "q": "Which Packers defensive back wore #66 and anchored Green Bay's defense with a gap-toothed grin?",
-      "choices": [
-        "Henry Jordan",
-        "Ray Nitschke",
-        "Willie Wood",
-        "Herb Adderley"
-      ],
-      "answer": 1,
-      "hint": "He played middle linebacker, was MVP of the 1962 NFL Championship, and starred in 'The Longest Yard'.",
-      "fact": "Ray Nitschke lost his front teeth during a college game at Illinois and wore his tough look proudly."
-    },
-    {
       "q": "Which Dallas Cowboys head coach was famous for his stoic demeanor and trademark fedora hat?",
       "choices": [
         "George Halas",
@@ -2058,162 +3970,6 @@ window.TRIVIA_BANK = {
       "answer": 2,
       "hint": "He invented the 4-3 defense and coached Dallas for its first 29 seasons.",
       "fact": "Landry led Dallas to 20 consecutive winning seasons from 1966 to 1985."
-    },
-    {
-      "q": "Which rival league team did the Packers beat 33-14 in Super Bowl II?",
-      "choices": [
-        "Houston Oilers",
-        "San Diego Chargers",
-        "Kansas City Chiefs",
-        "Oakland Raiders"
-      ],
-      "answer": 3,
-      "hint": "They wore Silver and Black and were led by quarterback Daryle Lamonica.",
-      "fact": "Super Bowl II was Vince Lombardi's final game coaching the Green Bay Packers."
-    },
-    {
-      "q": "Which quarterback was famous for scrambling all over the backfield for the Minnesota Vikings and New York Giants?",
-      "choices": [
-        "Fran Tarkenton",
-        "Roman Gabriel",
-        "Billy Kilmer",
-        "Joe Kapp"
-      ],
-      "answer": 0,
-      "hint": "He threw four touchdown passes in the Vikings' very first game in 1961.",
-      "fact": "Tarkenton retired as the NFL's all-time leader in passing yards, touchdowns, and completions."
-    },
-    {
-      "q": "Which legendary Kansas City Chiefs quarterback won Super Bowl IV MVP to close out the 1969 season?",
-      "choices": [
-        "Jack Kemp",
-        "George Blanda",
-        "Babe Parilli",
-        "Len Dawson"
-      ],
-      "answer": 3,
-      "hint": "He wore #16 and later became a longtime host of HBO's 'Inside the NFL'.",
-      "fact": "Kansas City's 23-7 win over Minnesota in Super Bowl IV was the final game before the AFL-NFL merger took effect."
-    },
-    {
-      "q": "Which colorful Chiefs head coach was famously mic'd up during Super Bowl IV yelling 'Keep matriculating the ball down the field, boys!'?",
-      "choices": [
-        "Al Davis",
-        "Sid Gillman",
-        "Lou Saban",
-        "Hank Stram"
-      ],
-      "answer": 3,
-      "hint": "He wore a sharp red blazer and called the famous '65 Toss Power Trap' play.",
-      "fact": "Hank Stram was the first head coach ever wired for sound by NFL Films during a Super Bowl."
-    },
-    {
-      "q": "Which Los Angeles Rams defensive front four struck fear into quarterbacks all through the 1960s?",
-      "choices": [
-        "The Purple People Eaters",
-        "The Steel Curtain",
-        "The Fearsome Foursome",
-        "The Doomsday Defense"
-      ],
-      "answer": 2,
-      "hint": "It featured Deacon Jones, Merlin Olsen, Rosey Grier, and Lamar Lundy.",
-      "fact": "Deacon Jones is widely credited with coining the football term 'sack'."
-    },
-    {
-      "q": "Which Packers running back was nicknamed 'The Golden Boy' and scored 176 points in a single 12-game season in 1960?",
-      "choices": [
-        "Paul Hornung",
-        "Donny Anderson",
-        "Elijah Pitts",
-        "Jim Taylor"
-      ],
-      "answer": 0,
-      "hint": "He won the Heisman Trophy at Notre Dame and handled both running and kicking duties.",
-      "fact": "Paul Hornung's 176 points in just 12 games stood as the NFL single-season scoring record for 46 years."
-    },
-    {
-      "q": "Which San Diego Chargers wide receiver was a pioneer of the deep passing game and wore #19?",
-      "choices": [
-        "Raymond Berry",
-        "Lance Alworth",
-        "Don Maynard",
-        "Charley Taylor"
-      ],
-      "answer": 1,
-      "hint": "His graceful leaping catches earned him the nickname 'Bambi'.",
-      "fact": "Lance Alworth became the very first primarily AFL player inducted into the Pro Football Hall of Fame."
-    },
-    {
-      "q": "Which team won the very first AFL Championship in 1960, led by quarterback George Blanda?",
-      "choices": [
-        "Buffalo Bills",
-        "Boston Patriots",
-        "Dallas Texans",
-        "Houston Oilers"
-      ],
-      "answer": 3,
-      "hint": "They wore Columbia blue uniforms and beat the Los Angeles Chargers 24-16.",
-      "fact": "The Houston Oilers repeated as AFL champions in 1961."
-    },
-    {
-      "q": "Which NFL commissioner guided the league through its explosive 1960s TV growth and the AFL-NFL merger?",
-      "choices": [
-        "Lamar Hunt",
-        "Pete Rozelle",
-        "Bert Bell",
-        "Paul Tagliabue"
-      ],
-      "answer": 1,
-      "hint": "He took over in 1960 at just 33 years old and introduced Monday Night Football.",
-      "fact": "Pete Rozelle's revenue-sharing TV deal turned the NFL into America's dominant sports league."
-    },
-    {
-      "q": "Which Dallas Cowboys wide receiver was nicknamed 'Bullet Bob' after winning Olympic gold in the 100-meter dash in 1964?",
-      "choices": [
-        "Cliff Branch",
-        "Bob Hayes",
-        "Lance Rentzel",
-        "Drew Pearson"
-      ],
-      "answer": 1,
-      "hint": "His blazing speed forced NFL defenses to invent the zone defense.",
-      "fact": "Bob Hayes remains the only person in history to win both an Olympic gold medal and a Super Bowl ring."
-    },
-    {
-      "q": "Which New York Giants quarterback threw seven touchdown passes in a single 1962 game against Washington?",
-      "choices": [
-        "Frank Gifford",
-        "Charlie Conerly",
-        "Sammy Baugh",
-        "Y.A. Tittle"
-      ],
-      "answer": 3,
-      "hint": "A famous 1964 photo shows him kneeling bloodied and helmetless in the end zone in Pittsburgh.",
-      "fact": "Y.A. Tittle won the 1963 NFL MVP award at age 37."
-    },
-    {
-      "q": "Which Philadelphia Eagles legend was the NFL's last great two-way '60-minute man', playing both center and linebacker?",
-      "choices": [
-        "Tommy McDonald",
-        "Sonny Jurgensen",
-        "Chuck Bednarik",
-        "Pete Retzlaff"
-      ],
-      "answer": 2,
-      "hint": "He was nicknamed 'Concrete Charlie' because he sold concrete in the offseason.",
-      "fact": "Bednarik preserved Philadelphia's 1960 NFL Championship win over Lombardi's Packers by tackling Jim Taylor on the final play."
-    },
-    {
-      "q": "Which Minnesota Vikings head coach led the team in freezing outdoor Metropolitan Stadium without heaters on the sidelines?",
-      "choices": [
-        "George Allen",
-        "Bud Grant",
-        "Norm Van Brocklin",
-        "Don Coryell"
-      ],
-      "answer": 1,
-      "hint": "Before coaching in the NFL, he won four Grey Cups in Canada and even played in the NBA.",
-      "fact": "Bud Grant famously banned sideline heaters because he believed they made players look soft to opponents."
     },
     {
       "q": "Which iconic nickname belonged to the Minnesota Vikings' ferocious defensive line of the late 1960s and 1970s?",
@@ -2228,30 +3984,6 @@ window.TRIVIA_BANK = {
       "fact": "Defensive tackle Alan Page later served as an Associate Justice of the Minnesota Supreme Court."
     },
     {
-      "q": "Which Baltimore Colts wide receiver was Johnny Unitas's favorite target and practiced routes relentlessly?",
-      "choices": [
-        "Fred Biletnikoff",
-        "Raymond Berry",
-        "Paul Warfield",
-        "Tommy McDonald"
-      ],
-      "answer": 1,
-      "hint": "He later coached the New England Patriots to Super Bowl XX.",
-      "fact": "Berry and Unitas hooked up for 631 completions and 68 touchdowns together."
-    },
-    {
-      "q": "Which Jets head coach won both the 1958 NFL Championship with the Colts and Super Bowl III with New York?",
-      "choices": [
-        "Allie Sherman",
-        "Sid Gillman",
-        "Blanton Collier",
-        "Weeb Ewbank"
-      ],
-      "answer": 3,
-      "hint": "He is the only coach to win both an NFL Championship and a Super Bowl with an AFL team.",
-      "fact": "Weeb Ewbank drafted Joe Namath in 1965 and helped build the Jets into champions."
-    },
-    {
       "q": "Which Dallas Cowboys quarterback was nicknamed 'Dandy Don' and later sang 'Turn out the lights, the party's over' on Monday Night Football?",
       "choices": [
         "Don Meredith",
@@ -2262,102 +3994,6 @@ window.TRIVIA_BANK = {
       "answer": 0,
       "hint": "He wore #17 and started for Dallas in the famous Ice Bowl.",
       "fact": "Don Meredith's Texas charm alongside Howard Cosell and Frank Gifford made Monday Night Football a cultural smash."
-    },
-    {
-      "q": "Which team won the 1964 NFL Championship by shutting out the favored Baltimore Colts 27-0?",
-      "choices": [
-        "Cleveland Browns",
-        "Detroit Lions",
-        "St. Louis Cardinals",
-        "Chicago Bears"
-      ],
-      "answer": 0,
-      "hint": "Quarterback Frank Ryan threw three touchdown passes to Gary Collins.",
-      "fact": "It remains the Cleveland Browns' most recent league championship."
-    },
-    {
-      "q": "Which Oakland Raiders quarterback was nicknamed 'The Mad Bomber' for his fearless deep passes in the late 1960s?",
-      "choices": [
-        "Ken Stabler",
-        "Tom Flores",
-        "Cotton Davidson",
-        "Daryle Lamonica"
-      ],
-      "answer": 3,
-      "hint": "He won AFL MVP awards in 1967 and 1969.",
-      "fact": "Lamonica threw six touchdown passes in a single 1969 game against the Buffalo Bills."
-    },
-    {
-      "q": "Which AFL founder and Kansas City Chiefs owner coined the name 'Super Bowl'?",
-      "choices": [
-        "Ralph Wilson",
-        "Lamar Hunt",
-        "Al Davis",
-        "Bud Adams"
-      ],
-      "answer": 1,
-      "hint": "He got the idea watching his kids play with a bouncy rubber 'Super Ball' toy.",
-      "fact": "The AFC Championship trophy is named the Lamar Hunt Trophy in his honor."
-    },
-    {
-      "q": "Which iconic football broadcaster teamed up with his son Ed to found NFL Films in the 1960s?",
-      "choices": [
-        "Curt Gowdy",
-        "Pat Summerall",
-        "Ray Scott",
-        "Ed Sabol"
-      ],
-      "answer": 3,
-      "hint": "Their slow-motion cinematography and dramatic orchestral scores turned pro football into cinema.",
-      "fact": "Ed Sabol won the film rights to the 1962 NFL Championship Game with a $3,000 bid."
-    },
-    {
-      "q": "Which Buffalo Bills team won back-to-back AFL Championships in 1964 and 1965?",
-      "choices": [
-        "Len Dawson's Chiefs",
-        "John Hadl's Chargers",
-        "Joe Namath's Jets",
-        "Jack Kemp's Buffalo Bills"
-      ],
-      "answer": 3,
-      "hint": "Their quarterback Jack Kemp later served as a U.S. Congressman and ran for Vice President.",
-      "fact": "Cookie Gilchrist and Jack Kemp powered Buffalo past San Diego in both title games."
-    },
-    {
-      "q": "Which legendary Chicago Bears founder and coach was known as 'Papa Bear' and led Chicago to the 1963 NFL Championship?",
-      "choices": [
-        "Curly Lambeau",
-        "Greasy Neale",
-        "George Halas",
-        "Steve Owen"
-      ],
-      "answer": 2,
-      "hint": "The NFC Championship trophy bears his name.",
-      "fact": "George Halas coached the Bears across four different stints spanning 40 seasons."
-    },
-    {
-      "q": "Which Cleveland Browns kicker was nicknamed 'The Toe' and played 21 seasons in the NFL?",
-      "choices": [
-        "Lou Groza",
-        "Jan Stenerud",
-        "George Blanda",
-        "Jim Bakken"
-      ],
-      "answer": 0,
-      "hint": "He also played offensive tackle and won four NFL Championships with Cleveland.",
-      "fact": "College football's award for the top placekicker is named the Lou Groza Award."
-    },
-    {
-      "q": "Which Green Bay Packers fullback won the 1962 NFL MVP award and formed 'Thunder and Lightning' with Paul Hornung?",
-      "choices": [
-        "Matt Snell",
-        "Larry Csonka",
-        "John Henry Johnson",
-        "Jim Taylor"
-      ],
-      "answer": 3,
-      "hint": "He wore #31 and scored the first rushing touchdown in Super Bowl history.",
-      "fact": "Jim Taylor ran for 1,474 yards and 19 touchdowns in 1962."
     },
     {
       "q": "Which legendary Raiders owner began his Oakland tenure as head coach and general manager in 1963?",
@@ -2372,138 +4008,6 @@ window.TRIVIA_BANK = {
       "fact": "Al Davis also briefly served as Commissioner of the AFL in 1966 right before the merger."
     },
     {
-      "q": "Which Packers wide receiver caught two touchdown passes in Super Bowl I after stepping in for an injured Boyd Dowler?",
-      "choices": [
-        "Boyd Dowler",
-        "Carroll Dale",
-        "Max McGee",
-        "Don Hutson"
-      ],
-      "answer": 2,
-      "hint": "He had only caught four passes all season and hadn't expected to play much that Sunday!",
-      "fact": "Max McGee's one-handed grab in the first quarter is one of the most famous early Super Bowl plays."
-    },
-    {
-      "q": "Which Washington Redskins quarterback was famous for his golden arm and later became a beloved longtime broadcaster?",
-      "choices": [
-        "Norm Snead",
-        "Charley Johnson",
-        "Billy Kilmer",
-        "Sonny Jurgensen"
-      ],
-      "answer": 3,
-      "hint": "Vince Lombardi once said he might be the best quarterback the league had ever seen.",
-      "fact": "Jurgensen led the NFL in passing yards five times across his career with Philadelphia and Washington."
-    },
-    {
-      "q": "Which Detroit Lions defensive tackle was known for his relentless pass rush and star turn in the movie 'Paper Lion'?",
-      "choices": [
-        "Night Train Lane",
-        "Alex Karras",
-        "Joe Schmidt",
-        "Lem Barney"
-      ],
-      "answer": 1,
-      "hint": "He later played Mongo in 'Blazing Saddles' and George Papadopolis on the TV sitcom 'Webster'.",
-      "fact": "Alex Karras was elected to the Pro Football Hall of Fame in 2020."
-    },
-    {
-      "q": "Which New York Jets running back scored the Jets' only touchdown in their famous Super Bowl III upset?",
-      "choices": [
-        "George Sauer",
-        "Emerson Boozer",
-        "Don Maynard",
-        "Matt Snell"
-      ],
-      "answer": 3,
-      "hint": "He wore #41 and rushed for 121 yards against Baltimore's top-ranked defense.",
-      "fact": "Snell carried the ball 30 times in Super Bowl III, wearing down the Colts' front seven."
-    },
-    {
-      "q": "Which Minnesota Vikings defensive end famously recovered a fumble in 1964 and ran 66 yards the wrong way into his own end zone?",
-      "choices": [
-        "Jim Marshall",
-        "Alan Page",
-        "Gary Larsen",
-        "Carl Eller"
-      ],
-      "answer": 0,
-      "hint": "Despite the legendary blooper, he played an ironman streak of 282 consecutive games.",
-      "fact": "Jim Marshall took the mistake in stride and helped the Vikings still win that game 27-22."
-    },
-    {
-      "q": "Which team played its home games at Fenway Park during the mid-1960s before moving to Foxborough?",
-      "choices": [
-        "New York Titans",
-        "Boston Patriots",
-        "Miami Dolphins",
-        "Buffalo Bills"
-      ],
-      "answer": 1,
-      "hint": "Their early logo featured a patriot snapping a football named Pat Patriot.",
-      "fact": "The Patriots played at Boston University Field, Harvard Stadium, and Fenway Park before Schaefer Stadium opened in 1971."
-    },
-    {
-      "q": "Which AFL expansion franchise joined the league in 1966 under co-owner Danny Thomas and later became a 1970s powerhouse?",
-      "choices": [
-        "Atlanta Falcons",
-        "Cincinnati Bengals",
-        "New Orleans Saints",
-        "Miami Dolphins"
-      ],
-      "answer": 3,
-      "hint": "Don Shula became their head coach in 1970.",
-      "fact": "The Dolphins returned the opening kickoff of their very first game 95 yards for a touchdown."
-    },
-    {
-      "q": "Which legendary coach founded the Cincinnati Bengals as an AFL expansion team in 1968?",
-      "choices": [
-        "Otto Graham",
-        "Hank Stram",
-        "Sid Gillman",
-        "Paul Brown"
-      ],
-      "answer": 3,
-      "hint": "He had previously founded and built the Cleveland Browns.",
-      "fact": "Paul Brown pioneered film study, face masks, and calling plays from the sidelines."
-    },
-    {
-      "q": "Which classic football play did Vince Lombardi famously run over and over again with guards Jerry Kramer and Fuzzy Thurston pulling?",
-      "choices": [
-        "The Wildcat",
-        "The Flea Flicker",
-        "The Packers Sweep",
-        "The West Coast Slant"
-      ],
-      "answer": 2,
-      "hint": "Lombardi famously said 'You run to daylight!' on this play.",
-      "fact": "Lombardi spent over half an hour teaching just the Packers Sweep at coaching clinics."
-    },
-    {
-      "q": "Which kicker became the first pure soccer-style placekicker to star in the AFL and win Super Bowl IV with Kansas City?",
-      "choices": [
-        "Jan Stenerud",
-        "Fred Cox",
-        "Garo Yepremian",
-        "Pete Gogolak"
-      ],
-      "answer": 0,
-      "hint": "He came to America from Norway on a ski-jumping scholarship to Montana State.",
-      "fact": "Jan Stenerud became the first pure placekicker ever inducted into the Pro Football Hall of Fame."
-    },
-    {
-      "q": "Which New York Jets receiver was Joe Namath's favorite deep threat and wore #13?",
-      "choices": [
-        "Bake Turner",
-        "Pete Lammons",
-        "George Sauer",
-        "Don Maynard"
-      ],
-      "answer": 3,
-      "hint": "He was one of the original New York Titans in 1960 and finished with over 11,800 receiving yards.",
-      "fact": "Even with a pulled hamstring in Super Bowl III, Maynard drew double coverage all day, opening up George Sauer."
-    },
-    {
       "q": "What historic game in January 1967 is remembered as the very first championship clash between the NFL and AFL?",
       "choices": [
         "The Greatest Game Ever Played",
@@ -2514,9 +4018,7 @@ window.TRIVIA_BANK = {
       "answer": 3,
       "hint": "At the time, it was officially billed as the 'AFL-NFL World Championship Game'.",
       "fact": "Tickets to Super Bowl I cost as little as $6 to $12, and the L.A. Coliseum didn't even sell out."
-    }
-  ],
-  "70s-nfl": [
+    },
     {
       "q": "Which Pittsburgh Steelers quarterback won four Super Bowls in the 1970s wearing #12?",
       "choices": [

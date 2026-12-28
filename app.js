@@ -8,7 +8,8 @@
 (() => {
   "use strict";
 
-  const STORAGE_KEY = "eugene_christmas_trivia_v1";
+  const STORAGE_KEY = "eugene_christmas_trivia_v2";
+  const LEGACY_STORAGE_KEY = "eugene_christmas_trivia_v1";
   const QUESTIONS_PER_ROUND = 20;
   const PASS_SCORE = 14;
   const TRIPLE_TIME_POINTS = 3;
@@ -19,39 +20,20 @@
      ----------------------------------------------------------------------- */
   const TRACKS = [
     {
-      id: "40s-music",
-      group: "music",
-      stage: "40s",
-      title: "'40s Junction",
-      subtitle: "Big Band, Swing & Golden Crooners",
-      logo: "images/logos/40s-junction.png",
-      backdrop: "images/backdrops/bg-stage-40s.svg",
-      accent: "#e24d3b",
-      accentDark: "#a62b1f",
-      glow: "rgba(226, 77, 59, 0.55)",
-      bg1: "#272b5e",
-      bg2: "#131630",
-      lightBtn: true,
-      sprites: [
-        { file: "crooner-tux", name: "Nat King Cole" },
-        { file: "ella-fitzgerald", name: "Ella Fitzgerald" },
-        { file: "mahalia-jackson", name: "Mahalia Jackson" },
-        { file: "ray-charles", name: "Ray Charles" }
-      ]
-    },
-    {
-      id: "50s-music",
+      id: "50s-easy",
       group: "music",
       stage: "50s",
-      title: "'50s Gold",
-      subtitle: "Doo-Wop, Jukebox Hits & Early Rock",
+      tier: "easy",
+      tierLabel: "Easy",
+      title: "'50s Gold — Easy",
+      subtitle: "Elvis, Chuck Berry & Doo-Wop Classics",
       logo: "images/logos/50s-gold.png",
       backdrop: "images/backdrops/bg-stage-50s.svg",
-      accent: "#e6b84c",
-      accentDark: "#ad7d1f",
-      glow: "rgba(230, 184, 76, 0.55)",
-      bg1: "#3d2514",
-      bg2: "#180f08",
+      accent: "#2ecc71",
+      accentDark: "#1c8c4c",
+      glow: "rgba(46, 204, 113, 0.52)",
+      bg1: "#2f2414",
+      bg2: "#161009",
       lightBtn: false,
       sprites: [
         { file: "chuck-berry", name: "Chuck Berry" },
@@ -61,18 +43,66 @@
       ]
     },
     {
-      id: "60s-music",
+      id: "50s-medium",
+      group: "music",
+      stage: "50s",
+      tier: "medium",
+      tierLabel: "Medium",
+      title: "'50s Gold — Medium",
+      subtitle: "Sun Records, Jukebox Hits & Rockabilly",
+      logo: "images/logos/50s-gold.png",
+      backdrop: "images/backdrops/bg-stage-50s.svg",
+      accent: "#e6b84c",
+      accentDark: "#ad7d1f",
+      glow: "rgba(230, 184, 76, 0.55)",
+      bg1: "#3d2514",
+      bg2: "#180f08",
+      lightBtn: false,
+      sprites: [
+        { file: "fats-domino", name: "Fats Domino" },
+        { file: "doowop-lead", name: "Sam Cooke" },
+        { file: "chuck-berry", name: "Chuck Berry" },
+        { file: "bo-diddley", name: "Bo Diddley" }
+      ]
+    },
+    {
+      id: "50s-hard",
+      group: "music",
+      stage: "50s",
+      tier: "hard",
+      tierLabel: "Hard",
+      title: "'50s Gold — Hard",
+      subtitle: "Deep Cuts, Studio Legends & Songwriters",
+      logo: "images/logos/50s-gold.png",
+      backdrop: "images/backdrops/bg-stage-50s.svg",
+      accent: "#e24d3b",
+      accentDark: "#a62b1f",
+      glow: "rgba(226, 77, 59, 0.55)",
+      bg1: "#451918",
+      bg2: "#1a0a0a",
+      lightBtn: true,
+      sprites: [
+        { file: "bo-diddley", name: "Bo Diddley" },
+        { file: "ray-charles", name: "Ray Charles" },
+        { file: "chuck-berry", name: "Chuck Berry" },
+        { file: "fats-domino", name: "Fats Domino" }
+      ]
+    },
+    {
+      id: "60s-easy",
       group: "music",
       stage: "60s",
-      title: "'60s Gold",
-      subtitle: "Motown, Soul & British Invasion",
+      tier: "easy",
+      tierLabel: "Easy",
+      title: "'60s Gold — Easy",
+      subtitle: "Beatles, Motown & Classic Soul Hits",
       logo: "images/logos/60s-gold.png",
       backdrop: "images/backdrops/bg-stage-60s.svg",
       accent: "#c8df32",
       accentDark: "#8da114",
       glow: "rgba(200, 223, 50, 0.55)",
-      bg1: "#3e1740",
-      bg2: "#170b1c",
+      bg1: "#291838",
+      bg2: "#130a1a",
       lightBtn: false,
       sprites: [
         { file: "diana-ross", name: "Diana Ross" },
@@ -82,30 +112,57 @@
       ]
     },
     {
-      id: "60s-nfl",
-      group: "nfl",
-      stage: "nfl",
-      title: "1960s NFL",
-      subtitle: "Lombardi, Broadway Joe & Early Super Bowls",
-      logo: "images/logos/nfl-shield.png",
-      backdrop: "images/backdrops/bg-field-nfl.svg",
-      accent: "#2ca85c",
-      accentDark: "#1a6e39",
-      glow: "rgba(44, 168, 92, 0.55)",
-      bg1: "#143524",
-      bg2: "#0a1b13",
-      lightBtn: true,
+      id: "60s-medium",
+      group: "music",
+      stage: "60s",
+      tier: "medium",
+      tierLabel: "Medium",
+      title: "'60s Gold — Medium",
+      subtitle: "British Invasion, Stax Soul & Garage Rock",
+      logo: "images/logos/60s-gold.png",
+      backdrop: "images/backdrops/bg-stage-60s.svg",
+      accent: "#f4b938",
+      accentDark: "#b88212",
+      glow: "rgba(244, 185, 56, 0.55)",
+      bg1: "#3e1740",
+      bg2: "#170b1c",
+      lightBtn: false,
       sprites: [
-        { file: "vince-lombardi", name: "Vince Lombardi" },
-        { file: "joe-namath", name: "Joe Namath #12" }
+        { file: "aretha-franklin", name: "Aretha Franklin" },
+        { file: "james-brown", name: "James Brown" },
+        { file: "stevie-wonder", name: "Stevie Wonder" },
+        { file: "diana-ross", name: "Diana Ross" }
       ]
     },
     {
-      id: "70s-nfl",
+      id: "60s-hard",
+      group: "music",
+      stage: "60s",
+      tier: "hard",
+      tierLabel: "Hard",
+      title: "'60s Gold — Hard",
+      subtitle: "Wrecking Crew, Funk Brothers & Rare Gems",
+      logo: "images/logos/60s-gold.png",
+      backdrop: "images/backdrops/bg-stage-60s.svg",
+      accent: "#e24d3b",
+      accentDark: "#a62b1f",
+      glow: "rgba(226, 77, 59, 0.55)",
+      bg1: "#45142b",
+      bg2: "#190812",
+      lightBtn: true,
+      sprites: [
+        { file: "james-brown", name: "James Brown" },
+        { file: "stevie-wonder", name: "Stevie Wonder" },
+        { file: "ray-charles", name: "Ray Charles" },
+        { file: "diana-ross", name: "Diana Ross" }
+      ]
+    },
+    {
+      id: "60s-70s-nfl",
       group: "nfl",
       stage: "nfl",
-      title: "1970s NFL",
-      subtitle: "Steel Curtain, Sweetness & Perfect Fins",
+      title: "60s–70s NFL",
+      subtitle: "Lombardi, Namath, Steel Curtain & Sweetness",
       logo: "images/logos/nfl-shield.png",
       backdrop: "images/backdrops/bg-field-nfl.svg",
       accent: "#f4b938",
@@ -115,6 +172,7 @@
       bg2: "#141109",
       lightBtn: false,
       sprites: [
+        { file: "joe-namath", name: "Joe Namath #12" },
         { file: "terry-bradshaw", name: "Terry Bradshaw #12" },
         { file: "walter-payton", name: "Walter Payton #34" }
       ]
@@ -250,13 +308,36 @@
   function loadSave() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return defaultSave();
-      const parsed = JSON.parse(raw);
-      return {
-        ...defaultSave(),
-        ...parsed,
-        prefs: { ...defaultSave().prefs, ...(parsed.prefs || {}) }
-      };
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          ...defaultSave(),
+          ...parsed,
+          prefs: { ...defaultSave().prefs, ...(parsed.prefs || {}) }
+        };
+      }
+      // Migrate any existing v1 progress cleanly onto the new 10-track IDs
+      const legacyRaw = localStorage.getItem(LEGACY_STORAGE_KEY);
+      if (legacyRaw) {
+        const old = JSON.parse(legacyRaw);
+        const migrated = defaultSave();
+        const keyMap = {
+          "50s-music": "50s-easy",
+          "60s-music": "60s-easy",
+          "70s-nfl": "60s-70s-nfl",
+          "80s-nfl": "80s-nfl",
+          "90s-nfl": "90s-nfl",
+          "broncos": "broncos"
+        };
+        for (const [oldKey, newKey] of Object.entries(keyMap)) {
+          if (old.scores && old.scores[oldKey] !== undefined) migrated.scores[newKey] = old.scores[oldKey];
+          if (old.cleared && old.cleared[oldKey]) migrated.cleared[newKey] = true;
+        }
+        migrated.prefs = { ...migrated.prefs, ...(old.prefs || {}) };
+        migrated.cardOpened = Boolean(old.cardOpened);
+        return migrated;
+      }
+      return defaultSave();
     } catch {
       return defaultSave();
     }
@@ -1255,14 +1336,20 @@
       card.style.setProperty("--card-accent-dark", track.accentDark);
       card.style.setProperty("--card-glow", track.glow);
 
+      const qCount = (window.TRIVIA_BANK && window.TRIVIA_BANK[track.id]) ? window.TRIVIA_BANK[track.id].length : 50;
+      const tierHtml = track.tier
+        ? `<span class="tier-pill tier-pill-${track.tier}">${track.tierLabel}</span>`
+        : "";
+
       card.innerHTML = `
         <div class="track-card-top">
           <span class="score-badge">BEST: ${best !== undefined ? best : "--"} / 20</span>
-          ${isCleared ? '<span class="cleared-badge">★ CLEARED</span>' : '<span class="score-badge">50 Qs</span>'}
+          ${isCleared ? '<span class="cleared-badge">★ CLEARED</span>' : `<span class="score-badge">${qCount} Qs</span>`}
         </div>
         <div class="track-logo-wrap">
           <img src="${track.logo}" alt="${track.title}" />
         </div>
+        ${tierHtml}
         <h3 class="track-card-title">${track.title}</h3>
         <p class="track-card-desc">${track.subtitle}</p>
         <div class="track-play-btn${track.lightBtn ? " light-text" : ""}" aria-hidden="true">
@@ -1309,31 +1396,34 @@
   /* -----------------------------------------------------------------------
      SPOILER-SAFE MUSIC SINGER SWAPPING HELPERS
      ----------------------------------------------------------------------- */
+  const FIFTY_ROSTER = [
+    { file: "chuck-berry",     name: "Chuck Berry" },
+    { file: "fats-domino",     name: "Fats Domino" },
+    { file: "bo-diddley",      name: "Bo Diddley" },
+    { file: "doowop-lead",     name: "Sam Cooke" },
+    { file: "ray-charles",     name: "Ray Charles" },
+    { file: "crooner-tux",     name: "Nat King Cole" }
+  ];
+
+  const SIXTY_ROSTER = [
+    { file: "diana-ross",      name: "Diana Ross" },
+    { file: "aretha-franklin", name: "Aretha Franklin" },
+    { file: "james-brown",     name: "James Brown" },
+    { file: "stevie-wonder",   name: "Stevie Wonder" },
+    { file: "ray-charles",     name: "Ray Charles" }
+  ];
+
   const ERA_STAGE_ROSTERS = {
-    "40s-music": [
-      { file: "crooner-tux",     name: "Nat King Cole" },
-      { file: "ella-fitzgerald", name: "Ella Fitzgerald" },
-      { file: "mahalia-jackson", name: "Mahalia Jackson" },
-      { file: "ray-charles",     name: "Ray Charles" }
-    ],
-    "50s-music": [
-      { file: "chuck-berry",     name: "Chuck Berry" },
-      { file: "fats-domino",     name: "Fats Domino" },
-      { file: "bo-diddley",      name: "Bo Diddley" },
-      { file: "doowop-lead",     name: "Sam Cooke" },
-      { file: "ray-charles",     name: "Ray Charles" }
-    ],
-    "60s-music": [
-      { file: "diana-ross",      name: "Diana Ross" },
-      { file: "aretha-franklin", name: "Aretha Franklin" },
-      { file: "james-brown",     name: "James Brown" },
-      { file: "stevie-wonder",   name: "Stevie Wonder" },
-      { file: "ray-charles",     name: "Ray Charles" }
-    ]
+    "50s-easy":   FIFTY_ROSTER,
+    "50s-medium": FIFTY_ROSTER,
+    "50s-hard":   FIFTY_ROSTER,
+    "60s-easy":   SIXTY_ROSTER,
+    "60s-medium": SIXTY_ROSTER,
+    "60s-hard":   SIXTY_ROSTER
   };
 
   function pickEraStageSprite(trackId, excludeFiles = []) {
-    const roster = ERA_STAGE_ROSTERS[trackId] || ERA_STAGE_ROSTERS["50s-music"];
+    const roster = ERA_STAGE_ROSTERS[trackId] || FIFTY_ROSTER;
     const pool = roster.filter((s) => !excludeFiles.includes(s.file));
     const candidates = pool.length > 0 ? pool : roster;
     return candidates[Math.floor(Math.random() * candidates.length)];
@@ -1459,14 +1549,7 @@
     const indices = drawQuestionIndices(trackId, QUESTIONS_PER_ROUND);
     const reserve = shuffle(bank.map((_, i) => i).filter((i) => !indices.includes(i)));
 
-    // For 40s-music, open with Mahalia + Ray so Nat King Cole & Ella visibly step onstage when matched
-    let spritePair;
-    if (track.id === "40s-music") {
-      const preferred = track.sprites.filter((s) => s.file === "mahalia-jackson" || s.file === "ray-charles");
-      spritePair = preferred.length === 2 ? preferred : shuffle(track.sprites).slice(0, 2);
-    } else {
-      spritePair = shuffle(track.sprites).slice(0, 2);
-    }
+    const spritePair = shuffle(track.sprites).slice(0, 2);
     if (spritePair.length < 2) spritePair.push(track.sprites[0]);
 
     game = {
@@ -2017,7 +2100,7 @@
       run() {
         closeModal("debug-modal");
         if (currentScreen !== "game" || !game || game.track.group !== "music") {
-          startRound("50s-music");
+          startRound("50s-easy");
         }
         const bank = game.bank;
         const currQIdx = game.queue[game.qIndex];
@@ -2058,7 +2141,7 @@
     {
       code: "unlock",
       group: "Gameplay & Progress",
-      desc: "Marks all 8 tracks cleared (18/20) & lights up the Champion Trophy.",
+      desc: "Marks all 10 tracks cleared (18/20) & lights up the Champion Trophy.",
       run() {
         TRACKS.forEach((t) => {
           save.cleared[t.id] = true;
@@ -2068,7 +2151,7 @@
         renderHub();
         SFX.win();
         spawnConfetti();
-        showToast("🔓 All 8 tracks unlocked & cleared!");
+        showToast("🔓 All 10 tracks unlocked & cleared!");
       }
     },
     {
@@ -2142,6 +2225,7 @@
       desc: "Wipes all saved scores, unlocks, and card history (fresh start).",
       run() {
         localStorage.removeItem(STORAGE_KEY);
+        localStorage.removeItem(LEGACY_STORAGE_KEY);
         save = defaultSave();
         isHeatingUp = false;
         cheatInfiniteLifelines = false;
